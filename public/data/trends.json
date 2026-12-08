@@ -1,10 +1,40 @@
 {
-  "updatedAt": "2026-09-30",
+  "updatedAt": "2026-12-08",
   "games": {
     "madden": {
       "label": "Madden 27",
-      "patchNote": "Sep 16 title update (1.006) is the big one: longer pass lead on downfield throws, WRs now fully accelerate out of a jostle win, Man Press punishes shading the wrong way, Combo no longer converts to Lock when pressed, your coverage shell is respected, QB Contain no longer wipes hot routes, and Half Slide stops flipping to Full Slide. Sep 3 landed the four queued fixes (jump catches, Aggressive Blocking holding, tackles vs contain, flip realign).",
+      "patchNote": "Patch check Dec 8, 2026: one title update since Oct 21. Nov 18 softened untarget (blockers no longer ignore an untargeted defender against a rush of three or fewer), stopped a pass-protection reset from wiping hot routes, closed user gap-shooting through ID Mike, and added plays to every offensive book plus new Nickel Wide calls on defense. Oct 21 (1.008) made Empty protection manual. Sep 16 (1.006) remains the baseline for passing and press. Items below the patch cards date from the Sep 30 survey.",
       "trends": [
+        {
+          "id": "m27-nov18-tu",
+          "category": "patch",
+          "title": "Nov 18 update: untarget softened, new plays in every offensive book",
+          "summary": "EA's Nov 18 title update is the only Madden patch since Oct 21. Blockers no longer completely ignore an untargeted defender when the defense rushes three or fewer. Resetting pass protection before the snap no longer wipes your hot routes. A user defender can no longer shoot an inside run gap through an ID Mike call, and pass rushers can now get off a double team after starting a move. Route-cut animations were matched to running speed. Every offensive playbook gained plays, a Madden '97 offense book was added, and the Nickel Wide fronts (Nickel Wide, Nickel 2-4 Wide, Nickel 3-3 Wide Jack) gained calls across team defensive books. Performance mode on PS5 and Xbox Series X now targets 90 FPS on a 120 Hz VRR display.",
+          "action": "The Falcons books changed: Gun Empty Bunch Tight and Gun Doubles Clamp Stack are new on offense and Nickel 2-4 Wide gained calls. The play bank was re-scraped Dec 8, so they are there to lab. None are on the sheet yet. The Madden '97 book is not on huddle.gg, so it is not in the play bank.",
+          "links": [
+            {
+              "label": "EA Nov 18 title update",
+              "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-november-18"
+            },
+            {
+              "label": "MUT.GG: Nov 18 notes",
+              "url": "https://www.mut.gg/news/madden-nfl-27-title-update-november-18th/"
+            }
+          ]
+        },
+        {
+          "id": "m27-oct21-tu",
+          "category": "patch",
+          "title": "Oct 21 update: Empty protection went manual",
+          "summary": "Title update 1.008 stopped Empty protection from picking up anyone outside the tackle box unless you ID him, made untargeted defenders completely ignored by blockers, closed a hurry-up audible that skipped the defensive package reset, and fixed Quarters-family safeties (Pounder, Roll Ring, Roll King, Cover 9) so they match verticals. Combo and Point Combo no longer swap when the receiver blocks.",
+          "action": "In any Empty set, ID the slot or edge blitzer before the snap. The Falcons guide carries the full notes.",
+          "links": [
+            {
+              "label": "EA Oct 21 title update",
+              "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-october-21"
+            }
+          ]
+        },
         {
           "id": "m27-sep16-tu",
           "category": "patch",
@@ -135,8 +165,42 @@
     },
     "cfb": {
       "label": "CFB 27",
-      "patchNote": "Sep 22 title update 4.5: run-action block targeting improved, custom contain adjustments now actually followed, QB spin behind the line nerfed, catch rates tuned on off-target or rushed throws, and the field-goal-block looping exploit fixed (plus Deion Sanders at Colorado). Sep 3 before it: longer pass lead, jostle acceleration fix, Man Press shading penalty, Combo-to-Lock fix, cloud flats obey adjustments.",
+      "patchNote": "Patch check Dec 8, 2026: no gameplay or playbook change since Title Update 5 (Oct 1). The Nov 17 title update's notes list uniforms and helmets only. Title Update 5 added Ballhawk strafe and stopped the defensive line auto pinching or spreading around QB sneak audibles; Sep 22 (4.5) nerfed the QB spin and made custom contain hold. Items below the patch cards date from the Sep 30 survey.",
       "trends": [
+        {
+          "id": "cfb-nov17-tu",
+          "category": "patch",
+          "title": "Nov 17 update: uniforms and helmets only",
+          "summary": "The only CFB 27 patch notes published since Title Update 5 are for the Nov 17 title update, and they list new uniforms and helmets and nothing else: no gameplay section and no playbook section. EA's news page shows no title update after Oct 1. Steam also logged unannounced builds on Oct 13 and Oct 29 with no notes, so their contents are unknown. Checked Dec 8, 2026.",
+          "action": "Nothing to re-test. The Ole Miss and Iowa plans stand as refreshed for Title Update 5.",
+          "links": [
+            {
+              "label": "SteamPeaks: Nov 17 notes",
+              "url": "https://steampeaks.com/patchnotes/note/1938841"
+            },
+            {
+              "label": "SteamPeaks: build history",
+              "url": "https://steampeaks.com/app/4032350/ea-sports-college-football-27/patches"
+            },
+            {
+              "label": "EA CFB 27 news",
+              "url": "https://www.ea.com/games/ea-sports-college-football/college-football-27/news"
+            }
+          ]
+        },
+        {
+          "id": "cfb-oct1-tu",
+          "category": "patch",
+          "title": "Oct 1 Title Update 5: Ballhawk strafe, sneak front fix",
+          "summary": "Four gameplay changes: you can strafe while holding Ballhawk, the QB no longer super dives when sliding near the first-down line, the defensive line no longer auto pinches or spreads when the offense audibles into or out of QB sneak, and interceptions carried into the end zone are no longer ruled safeties. No playbook changes.",
+          "action": "Read the defensive line again after they audible around the sneak; it no longer moves by itself.",
+          "links": [
+            {
+              "label": "EA Oct 1 title update",
+              "url": "https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb27-title-update-october-1st-2026"
+            }
+          ]
+        },
         {
           "id": "cfb-sep22-tu",
           "category": "patch",

@@ -18,6 +18,8 @@
 // re-scrape. TU3 (Aug 6) fixed Cover 3 Match skate rules vs bunch once
 // Underneath/Over The Top is set and retuned its checks vs 4-strong; TU4
 // (Sep 3) taxed wrong-way press shading. No plays removed; notes updated.
+// 2026-12-08: patch check, nothing to change. No gameplay or playbook update
+// since TU5; the Nov 17 title update notes list uniforms and helmets only.
 //
 // Doctrine (see docs/olemiss-gameplan.md):
 // - Underdog ball: shorten the game, bleed clock, take the checkdown.

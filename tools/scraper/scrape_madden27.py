@@ -23,6 +23,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import re
 import time
@@ -72,7 +73,7 @@ def get_playbook_list() -> list[dict]:
 
         # Name may be split across child divs (cfb.fan-style markup);
         # first text segment is the team/book name.
-        name = link.get_text("|", strip=True).split("|")[0]
+        name = link_label(link)
 
         if slug.endswith("-off"):
             pb_type = "offense"
@@ -102,10 +103,26 @@ def get_playbook_list() -> list[dict]:
     return unique
 
 
+BADGE_CLASS = re.compile(r"pill|new-label|badge")
+
+
+def link_label(link) -> str:
+    """First text segment of an anchor, ignoring badge elements.
+
+    Since the Nov 18 2026 title update huddle.gg puts a "New" badge inside
+    the anchor of every added play (play-tile2__new-pill) and formation
+    (playbooks-list__new-label). Without this the badge text becomes the
+    name of every new play and formation."""
+    link = copy.copy(link)
+    for badge in link.find_all(class_=BADGE_CLASS):
+        badge.decompose()
+    return link.get_text("|", strip=True).split("|")[0].strip()
+
+
 def extract_play_name(link) -> str:
     """Play anchors can hold extra child nodes (diagram alt/caption).
-    The first text segment is the play name."""
-    return link.get_text("|", strip=True).split("|")[0].strip()
+    The first non-badge text segment is the play name."""
+    return link_label(link)
 
 
 def scrape_formation_plays(formation_url: str, playbook_slug: str,
@@ -173,7 +190,7 @@ def scrape_playbook(playbook: dict) -> dict:
             if not match:
                 continue
             formation_slug = match.group(1)
-            formation_name = link.get_text("|", strip=True).split("|")[0]
+            formation_name = link_label(link)
             plays = scrape_formation_plays(
                 urljoin(BASE_URL, href), playbook["slug"], formation_slug
             )
@@ -193,7 +210,7 @@ def scrape_playbook(playbook: dict) -> dict:
             if not match:
                 continue
             formation_slug = match.group(1)
-            formation_name = link.get_text("|", strip=True).split("|")[0]
+            formation_name = link_label(link)
             group_name = scrape_huddle.determine_formation_group(
                 formation_name, formation_slug
             )

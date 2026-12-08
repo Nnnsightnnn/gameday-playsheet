@@ -1,6 +1,6 @@
 # Falcons Game Plan — Madden 27
 
-**Refreshed 2026-10-27** · patch state: TU v1.008 (Oct 21), plus TU Sep 3 (v1.005) and TU Sep 16 (v1.006)
+**Patch check 2026-12-08** · patch state: TU Nov 18, the only title update since TU v1.008 (Oct 21) · last full refresh 2026-10-27
 Load in-app: Tweaks panel → Game plans → Falcons · Madden 27 → Load.
 
 This is a patch diff, not a rebuild. The drive scripts, counters, 2-4-5 Over Wide base and
@@ -8,6 +8,43 @@ the ritual are unchanged, because you have reps in them. Three title updates tou
 rules underneath a handful of calls, and the roster moved under the plan's notes.
 
 ---
+
+## What changed on 12/8
+
+One title update shipped since the last check: **Nov 18** (EA's notes are dated Nov 17 and give
+no version number). Nothing on the sheet was removed. Four things moved.
+
+**1. L SPOT is now Z SPOT.** huddle.gg lists Z SPOT where L SPOT was in all four Gun Bunch
+sets. The sheet's vs Man Press row and the bunch package now point at Z SPOT. EA's notes don't
+mention the rename, so look at the art once in the play-call screen. If your saved sheet still
+shows L SPOT, it will keep showing it until you reload the plan or re-add the play.
+
+**2. Untarget got one exception.** EA: "Improved pass protection logic to prevent blockers
+from completely ignoring untargeted defenders when the defense rushes 3 or fewer players."
+Against a three-man rush your line can pick up the untargeted man again. Against four or
+more, EA changed nothing, so the bet described under vs Blitz still stands.
+
+**3. A protection reset no longer wipes your hot routes.** Before Nov 18, resetting pass
+protection pre-snap reset the whole play. Now you can hot route, then fix the protection.
+
+**4. The Falcons books grew.** Every offensive playbook gained plays, and EA added calls to
+the Nickel Wide fronts across team defensive books. In the Falcons books, per huddle.gg on
+Dec 8:
+
+- **Gun Empty Bunch Tight** is new, 18 plays, including MESH CROSS COUNTRY (EA tags it as the
+  Week 6 two-point play). It is an Empty set, so the Oct 21 rule applies: ID the outside
+  blitzer or he is free.
+- **Gun Doubles Clamp Stack** is new, 27 plays.
+- **Nickel 2-4 Wide** went from 24 calls to 36: COV 2 LURK INVERT, COVER 2 LURK, COVER 2 SPIN,
+  LB MID BLITZ, LB MID BLITZ 3, LB SIM 2 HOLE, LB SIM 3, NICKEL SIM 2, OVERLOAD 3 SEAM,
+  TEX SS BLITZ 3, TEX SS HOT BLITZ and TEX SS SIM 2. COVER 3 SHOW 2 is now listed as
+  COVER 9 SHOW 2 there and in Nickel 2-4 and Dime 2-3.
+- **2-4-5 Over Wide**, your base, is unchanged at 18 calls.
+
+None of the new plays are on the sheet. They are in the play bank (the catalog was re-scraped
+Dec 8) and nobody has labbed them for this plan, so this guide makes no claim about them.
+Across all 86 books the play bank went from 37,764 plays to 39,440, with 63 new formations.
+EA's new Madden '97 offense book is not listed on huddle.gg, so it is not in the play bank.
 
 ## What changed on 10/27
 
@@ -71,8 +108,19 @@ That changes the passing doctrine — see below.
 | | **Pounder / Roll Ring / Roll King / Cover 9** safeties now match verticals regardless of underneath man/match | Split-field calls are viable. COVER 9 ZONE added. |
 | | DBs no longer swap Combo / Point Combo assignments when the receiver blocks | Combo calls are trustworthy again. |
 
-Nothing newer than Oct 21 has shipped as of Oct 27. A known post-1.008 issue keeps some players
-out of Online Franchise and Superstar; it does not touch head-to-head.
+| **Nov 18 — TU** | Blockers no longer **completely ignore untargeted defenders when the defense rushes 3 or fewer** | Softens Oct 21 against a three-man rush only. Against four or more, untarget is still a bet. |
+| | Resetting Pass Protection pre-play no longer resets the play and clears Hot Routes | Hot route first, fix protection second. It holds now. |
+| | User defenders can no longer shoot inside run gaps despite an "ID Mike" assignment | An ID on the run game is honored against a user in the box. |
+| | Pass rushers can disengage from double teams after starting a rush move | EA gives no more detail. No call changes. |
+| | WR route-cut animations now match the player's running speed | EA gives no more detail. No call changes. |
+| | Kickoff bouncing out the back of the end zone comes out to the 20, not the 35 | Field position rule fix. |
+| | **Every offensive playbook gained plays**; Nickel Wide, Nickel 2-4 Wide and Nickel 3-3 Wide Jack gained calls across defensive books; a Madden '97 offense book was added | Falcons: Gun Empty Bunch Tight and Gun Doubles Clamp Stack are new, Nickel 2-4 Wide has twelve new calls. See What changed on 12/8. |
+| | Mid-season X-Factor shuffle | No Falcons player is named, promoted or demoted. |
+| | PS5 and Xbox Series X Performance mode targets 90 FPS in gameplay (needs a 120 Hz VRR display) | EA describes lower input-to-display latency. It says nothing about timing windows. |
+
+Nothing newer than Nov 18 has shipped as of Dec 8. EA's news page lists one other game update in
+the window, the Dec 3 Zero Chill program, which is Ultimate Team content with no gameplay or
+playbook section.
 
 ### Meta honesty
 
@@ -209,7 +257,7 @@ pressed.** This book has eight bunch/stack formations. That is its biggest struc
 - **CHEAT DRAG RUB CROSSER** (Gun Bunch Wide Nasty) — tightest split in the book, built-in rub.
 - **MESH DIG** (Gun Bunch TE) — crossers pick each other, dig is the third level.
 - **X CURL** (Gun Y Off Trips Close) — London isolated backside. Take the one-on-one.
-- **L SPOT** (Gun Bunch) — release traffic frees the spot sitter.
+- **Z SPOT** (Gun Bunch) — release traffic frees the spot sitter. Listed as L SPOT before the Nov 18 update.
 
 ### vs Blitz / Mug
 
@@ -237,6 +285,9 @@ be a nudge. Now it's a bet:
   patch nobody will drift onto him. Keep a second macro that is **HB pass block only**, with
   no untarget, and switch to it.
 - Still dead on RPOs (Aug 17 LCU).
+- **Nov 18 exception.** When the defense rushes three or fewer, blockers no longer completely
+  ignore the untargeted man. That covers the drop-eight look only. EA said nothing about
+  four-man or heavier rushes, so the two rules above are unchanged there.
 
 Same trap as before: macros map to **depth-chart position, not field position**, so they
 break when the formation flips. Only macro players who don't move (TE, HB, WR3), or build
@@ -386,6 +437,11 @@ in practice mode.
 ---
 
 ## Sources
+
+Patch check (12/8): EA's Nov 18 title-update notes
+(ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-november-18), EA's
+Madden 27 news index for the Oct 22 to Dec 8 window (ea.com/games/madden-nfl/madden-nfl-27/news),
+and the huddle.gg Falcons playbook pages as scraped Dec 8 for play counts and names.
 
 Patch facts (10/27) are from EA's own title-update notes: Sep 16
 (ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-september-16) and Oct 21

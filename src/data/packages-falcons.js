@@ -49,6 +49,19 @@
 //   - DBs no longer swap Combo / Point Combo assignments when the receiver
 //     blocks, and (TU Sep 16) Combo no longer turns into Lock when pressed.
 //
+// TU Nov 18 check, 2026-12-08: no package needs a new call.
+//   - "Improved pass protection logic to prevent blockers from completely
+//     ignoring untargeted defenders when the defense rushes 3 or fewer
+//     players." WHIPSAW and VACANCY untarget against pressure looks, so the
+//     Oct 21 reading still applies to them: against four or more rushers EA
+//     has said nothing new. If the defense bails to a three-man rush, the
+//     line may now pick up the untargeted backer after all (read).
+//   - Resetting Pass Protection pre-play no longer clears Hot Routes, so
+//     fixing a protection by hand after a macro no longer costs the routes.
+//   - Catalog re-scrape 12/08: huddle.gg lists L SPOT as Z SPOT, so the
+//     bunch package twin now points at the Z SPOT id. EA's notes do not
+//     mention the rename; check the art in the play-call screen once.
+//
 // Honest limits: huddle.gg ships play names, not assignments, so the stock
 // rush count of each base call is a read until it is checked in practice
 // mode. Every adjustment carries a conf tag; `read` means test it first.
@@ -253,7 +266,7 @@ export const FALCONS_PACKAGES = [
     active: true,
     base: { playId: 'falcons-off-gun-bunch-wide-nasty-cheat-drag-rub-crosser', name: 'CHEAT DRAG RUB CROSSER', formation: 'Gun Bunch Wide Nasty', type: 'pass' },
     twins: [
-      { playId: 'falcons-off-gun-bunch-wide-nasty-l-spot', name: 'L SPOT', type: 'pass', role: 'Release traffic frees the spot sitter vs man. Same bunch, different winner.' },
+      { playId: 'falcons-off-gun-bunch-wide-nasty-z-spot', name: 'Z SPOT', type: 'pass', role: 'Release traffic frees the spot sitter vs man. Same bunch, different winner.' },
       { playId: 'falcons-off-gun-bunch-wide-nasty-branch-return', name: 'BRANCH RETURN', type: 'pass', role: 'The return route when a ghost sim drops a hook into the crossers.' },
       { playId: 'falcons-off-gun-bunch-wide-nasty-inside-zone', name: 'INSIDE ZONE', type: 'run', role: 'If the mugs back out, the box is light. Keeps the mug honest.' },
       { playId: 'falcons-off-gun-bunch-wide-nasty-hb-slip-screen', name: 'HB SLIP SCREEN', type: 'run', role: 'Against a real six-man send. Bijan in space behind the rush.' },

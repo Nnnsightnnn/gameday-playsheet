@@ -1,5 +1,14 @@
-// Falcons (Madden 27) — REFRESHED 2026-10-27 (patch: TU v1.008, Oct 21; also
-// covers TU Sep 3 v1.005 and TU Sep 16 v1.006). A diff against the 8/19 build:
+// Falcons (Madden 27) — PATCH CHECK 2026-12-08 (patch: TU Nov 18, the only
+// title update since Oct 21; EA gives it no version number). A diff against
+// the 10/27 build: L SPOT is now listed as Z SPOT (id changed), the untarget
+// note gains the three-man-rush exception, and the catalog was re-scraped
+// from huddle.gg on 12/08 because every offensive book gained plays. No play
+// on the sheet was removed. No new play was added to the sheet: the new
+// formations (Gun Empty Bunch Tight, Gun Doubles Clamp Stack, twelve new
+// Nickel 2-4 Wide calls) are in the play bank and unlabbed.
+//
+// Prior header (2026-10-27, patch: TU v1.008, Oct 21) follows. It also
+// covered TU Sep 3 v1.005 and TU Sep 16 v1.006. A diff against the 8/19 build:
 // empty-protection ID notes, untarget macro, press shading, one Cover 9 call,
 // and roster-stale names (Phillips, Walker, Pearce) swapped out. No plays or
 // playbooks were added by any TU since the 8/07 scrape, so no re-scrape.
@@ -98,6 +107,32 @@
 //   - Quarters safeties in Pounder / Roll Ring / Roll King / Cover 9 now match
 //     verticals regardless of underneath man/match. Cover 9 added to vs12.
 //   - DBs no longer swap Combo / Point Combo assignments on a WR block.
+// TU Nov 18 (EA notes dated Nov 17, no version number given):
+//   - "Improved pass protection logic to prevent blockers from completely
+//     ignoring untargeted defenders when the defense rushes 3 or fewer
+//     players." Softens Oct 21 against a three-man rush only. EA says
+//     nothing about four or more, so untarget is still a bet there (read).
+//   - Resetting Pass Protection pre-play no longer resets the whole play and
+//     clears Hot Routes. A protection reset after a hot route is safe now.
+//   - User defenders can no longer shoot inside run gaps despite an
+//     "ID Mike" assignment.
+//   - Pass rushers can disengage from double teams after starting a move.
+//   - WR route-cut animations now match running speed. EA gives no detail.
+//   - Kickoff out the back of the end zone comes out to the 20, not the 35.
+//   - Playbooks: every offensive book gained plays, and the Nickel Wide
+//     family (Nickel Wide, Nickel 2-4 Wide, Nickel 3-3 Wide Jack) gained
+//     calls across team defensive books. Falcons per huddle.gg 12/08:
+//     Gun Empty Bunch Tight (18 plays) and Gun Doubles Clamp Stack (27) are
+//     new; Nickel 2-4 Wide went from 24 calls to 36; 2-4-5 Over Wide is
+//     unchanged at 18. Renames in the listing, not mentioned by EA: L SPOT
+//     is now Z SPOT (four Gun Bunch sets) and COVER 3 SHOW 2 is now
+//     COVER 9 SHOW 2 (Nickel 2-4, Nickel 2-4 Wide, Dime 2-3).
+//     Whole catalog, 8/07 scrape vs 12/08 scrape: 37,764 plays to 39,440,
+//     63 new formations, all 86 books still listed. EA's new Madden '97
+//     offense book is not on huddle.gg, so it is not in the play bank.
+//   - Mid-season X-Factor shuffle names no Falcons player.
+//   - PS5 / Xbox Series X Performance mode targets 90 FPS in gameplay on a
+//     120 Hz VRR display. EA describes lower input-to-display latency only.
 
 const OFF = 'Falcons'
 const DEF = 'Falcons'
@@ -178,7 +213,7 @@ export const FALCONS_PLAN = {
       { playId: 'falcons-off-gun-bunch-wide-nasty-cheat-drag-rub-crosser', name: 'CHEAT DRAG RUB CROSSER', type: 'pass', formation: 'Gun Bunch Wide Nasty', playbook: OFF, note: 'Tightest split in the book. Built-in rub' },
       { playId: 'falcons-off-gun-bunch-te-mesh-dig', name: 'MESH DIG', type: 'pass', formation: 'Gun Bunch TE', playbook: OFF, note: 'Crossers pick each other, dig is the 3rd level' },
       { playId: 'falcons-off-gun-y-off-trips-close-x-curl', name: 'X CURL', type: 'pass', formation: 'Gun Y Off Trips Close', playbook: OFF, note: 'London isolated backside. Take the 1-on-1' },
-      { playId: 'falcons-off-gun-bunch-l-spot', name: 'L SPOT', type: 'pass', formation: 'Gun Bunch', playbook: OFF, note: 'Release traffic frees the spot sitter vs man' },
+      { playId: 'falcons-off-gun-bunch-z-spot', name: 'Z SPOT', type: 'pass', formation: 'Gun Bunch', playbook: OFF, note: 'Release traffic frees the spot sitter vs man. Was L SPOT' },
     ],
 
     ctrblitz: [

@@ -7,6 +7,8 @@
 // shading, stopped Combo turning into Lock in press, allowed hot routes on
 // man-check defenders, and made Cloud Flats honor drop depth. Man Pressure
 // stays home: no plays removed; Cover 0 notes now say don't guess-shade.
+// 2026-12-08: patch check, nothing to change. No gameplay or playbook update
+// since TU5; the Nov 17 title update notes list uniforms and helmets only.
 //
 // Doctrine (see docs/iowa-gameplan.md):
 // - Underdog ball: shorten the game, bleed clock, take the checkdown.

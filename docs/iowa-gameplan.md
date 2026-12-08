@@ -6,7 +6,7 @@ note. This doc is the layer the sheet can't hold: doctrine, protocol, counters.*
 
 ---
 
-## Patch facts since 1.006 (refreshed Oct 8, 2026 · current: TU5, v1.014)
+## Patch facts since 1.006 (refreshed Oct 8, 2026 · current: TU5, v1.014 · checked Dec 8, 2026)
 
 - **TU3 (Aug 6):** Cover 3 Match checks retuned vs 4-strong (weak seam-flat
   defender plays tighter), and hook/curl defenders no longer play skate rules
@@ -28,6 +28,13 @@ note. This doc is the layer the sheet can't hold: doctrine, protocol, counters.*
   sneak, so read the line again after their audible. QB slide super-dive at
   the sticks fixed. Nothing touched blitzes, sims, tempo, RPOs or the sneak
   meter.
+- **Patch check Dec 8, 2026:** nothing to change. No gameplay or playbook
+  update has shipped since TU5. The only patch notes published after Oct 1
+  are for the Nov 17 title update, and they list new uniforms and helmets
+  only (steampeaks.com/patchnotes/note/1938841). EA's news page shows no
+  title update after Oct 1. Steam also logged unannounced builds on Oct 13
+  and Oct 29 with no notes, so their contents are unknown. cfb.fan refused
+  the scraper on Dec 8, so the play catalog was not re-checked.
 - **On this sheet:** Cover 3 Match got better vs 4-strong (vs10 call) and
   needs Underneath vs bunch in the red zone. Mike Blitz 0 is still the money
   blitz, but Cover 0 eats the TU4 press tax hardest: no guess shades, press
