@@ -184,16 +184,16 @@ describe('Falcons roster reality', () => {
     expect(plan.doctrine.honest.toLowerCase()).toMatch(/nose/);
   });
 
-  it('puts Dexter at nose and keeps the 3-tech graded as a hole', () => {
-    // Week 1 roster (9/9/26): Gervon Dexter Sr. arrived from Chicago on
-    // cutdown day. He is the only DT above 74; the interior is still thin.
+  it('puts Dexter at nose and keeps the 3-tech below a fit', () => {
+    // Gervon Dexter Sr. arrived from Chicago on cutdown day (8/30). Week 14
+    // roster (12/10): Dexter 82, Dorlus up to 77, still not a true 3-tech.
     const nose = plan.roles.find((r) => r.id === 'def.1t');
     const three = plan.roles.find((r) => r.id === 'def.3t');
     expect(nose.holder.name).toMatch(/Dexter/);
-    expect(nose.holder.ovr).toBe(79);
+    expect(nose.holder.ovr).toBe(82);
     expect(nose.holder.grade).not.toBe('hole');
-    expect(three.holder.grade).toBe('hole');
-    expect(three.holder.ovr).toBeLessThanOrEqual(74);
+    expect(three.holder.grade).not.toBe('fit');
+    expect(three.holder.ovr).toBeLessThan(nose.holder.ovr);
   });
 
   it('does not start players who are unavailable on the Week 1 roster', () => {
@@ -202,6 +202,15 @@ describe('Falcons roster reality', () => {
     const holders = plan.roles.map((r) => r.holder.name);
     holders.forEach((n) => {
       expect(n).not.toMatch(/Pearce|Jalon Walker|Andersen|Phillips/);
+    });
+  });
+
+  it('names no player who has left the Falcons roster', () => {
+    // Week 14 roster (12/10): Bates traded to JAX 11/9; Tua, Neuzil and
+    // Christian Harris are gone. Not a holder, backup or alt anywhere.
+    const names = plan.roles.flatMap((r) => [r.holder, r.backup, r.alt].filter(Boolean).map((p) => p.name));
+    names.forEach((n) => {
+      expect(n).not.toMatch(/Bates|Tagovailoa|Neuzil|Christian Harris/);
     });
   });
 

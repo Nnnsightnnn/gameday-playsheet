@@ -1,6 +1,6 @@
 # Falcons Game Plan — Madden 27
 
-**Roster check 2026-12-15** (Bates trade) · **Patch check 2026-12-08** · patch state: TU Nov 18, the only title update since TU v1.008 (Oct 21) · last full refresh 2026-10-27
+**Roster check 2026-12-15** (Bates trade; Tua, Neuzil and Christian Harris gone) · **Patch check 2026-12-08** · patch state: TU Nov 18, the only title update since TU v1.008 (Oct 21) · last full refresh 2026-10-27
 Load in-app: Tweaks panel → Game plans → Falcons · Madden 27 → Load.
 
 This is a patch diff, not a rebuild. The drive scripts, counters, 2-4-5 Over Wide base and
@@ -19,6 +19,13 @@ there at 95 OVR. Nothing on offense moves. Three things on defense do:
    him to FS on the depth chart.
 2. **Bowman takes the slot on zone calls too**, not just man, because Watts is needed at safety.
 3. **COVER 1 STING boxes Brown now**, so the untarget warning under vs Blitz names him.
+4. **Three more starters are gone: Tua, center Ryan Neuzil and WILL Christian Harris.**
+   **Michael Penix Jr. (73) is QB1**, with Andy Dalton (70) behind him; the quarterback
+   section below is rewritten for him. **Corey Levin (65) is the only center left**, and his 67
+   run block finesse makes the frontside reach a coin flip, so lean on duo and gap behind
+   Lindstrom. **Kendal Daniels (73) is the WILL** and the blitzer on WILL BLITZ 3. Penix (IR 12/9)
+   and Deablo (IR 12/5) are hurt in real life but still on the Week 14 game roster, so check the
+   depth chart in-game before kickoff.
 
 The sheet in the app carries the same changes in its play notes.
 
@@ -103,7 +110,8 @@ the defense you run.
 
 **4. The quarterback was wrong.** The old plan built a driven-throw, shot-heavy passing game
 on "Penix 92 THP." **Tua Tagovailoa 74 is QB1 on the launch roster; Penix 72 is the backup.**
-That changes the passing doctrine — see below.
+That changes the passing doctrine — see below. (12/15: Tua has since left the roster; Penix 73 is
+QB1 now.)
 
 ---
 
@@ -159,6 +167,8 @@ Four depth-chart changes, all from EA's launch ratings.
 field; a tight end seam or a back on a wheel is a free completion against 54 man coverage.
 Harris is also the only Falcons linebacker EA labels a **Run Stopper**, and his **PUR 84** is
 the best pursuit number in the room. Your read of him as the chase-down linebacker is right.
+**12/15:** Harris has since left the roster. Kendal Daniels (73: PUR 83, TAK 83, ZCV 71, MCV 61)
+starts at WILL; keep him out of man on a back.
 
 **On man calls, Clark Phillips III takes the slot.** Watts stays on the field as your third
 safety — just not as the matched defender. More on this below.
@@ -175,13 +185,14 @@ Harrison (POW 85) is the pass-rush sub.
 
 ## The quarterback problem
 
-**Tua: TAS 90 · TAM 84 · TAD 84 · THP 87 · AWR 69.** That is a rhythm thrower working a
-defined read. It is not a full-field progression reader and it is not a deep-ball arm.
+**Penix, 12/15: THP 92 · TAS 87 · TAM 83 · TAD 79 · AWR 72.** Tua is off the roster, and
+Penix keeps most of what made the rhythm game work (87 short accuracy against Tua's 90) while
+adding the arm. 72 awareness still says defined reads, not a full-field progression.
 
-**So this offense lives 0–18 yards, on timing.** The shot calls in Attack Drive and vs
-Single-High are **situational** — take them off play-action or a confirmed one-on-one, not as
-staples. If you want a real vertical threat, that is the argument for subbing Penix (THP 92),
-and you pay for it with worse rhythm throws on every other snap.
+**So this offense still lives 0–18 yards, on timing.** The shot calls in Attack Drive and vs
+Single-High stay **situational**, taken off play-action or a confirmed one-on-one, but with a
+92 arm they are a real threat now rather than a gamble. Andy Dalton (70: THP 87, AWR 73) is the
+backup; if Penix is out in your mode, take the shots off the sheet.
 
 **Timing-Based Catching is the mechanic that matters most to you.** Green catches are near
 guaranteed even in double coverage; red is a guaranteed drop no matter how open you are. Set
@@ -423,7 +434,7 @@ The sim pressures are the most interesting calls on the page — **COVER 3 SIM P
 **INVERT 2 SIM** show heat, rush four, and keep seven in coverage. That is the one defensive
 idea a serious lab shop (Madden Prodigy) is publicly chasing in M27.
 
-**WILL BLITZ 3** sends Harris, your best free runner. **DOUBLE CB BLITZ** is a changeup — show
+**WILL BLITZ 3** sends Daniels (PUR 83, TAK 83), your free runner. **DOUBLE CB BLITZ** is a changeup — show
 it twice a game, no more.
 
 ---

@@ -27,26 +27,36 @@
 //    old plan used exactly once (buried in `pressure`). Three safeties on the
 //    grass; true slot CB only when the call is man.
 //
+// ── ROSTER 12/15 (EA Week 14 roster, Dec 10, via madden.tools) ──
+// Gone: FS Bates (traded to JAX 11/9), QB Tua, C Neuzil, WILL Christian
+// Harris. In: QB1 Penix 73, C Levin 65 (a hole: RBF 67), WILL Daniels 73.
+// Deablo is down to 77 (ZCV 75). The user is now Sydney Brown deep; see the
+// defense block. Real-life IR (Penix 12/9, Deablo 12/5) does not remove them
+// from the game roster. The launch notes below are kept as history and
+// corrected inline where the roster moved.
+//
 // ── WHAT THE LAUNCH RATINGS SAY (EA first-party, ea.com + maddenratings) ──
-// BATES 94 FS: archetype Zone-S. ZCV 93 / MCV 85, PRC 95, PUR 93 — but
-//   BSH 56 and STR 59. His Superstar "Deep In Zone KO" only fires 20+ YARDS
-//   FROM THE LoS INSIDE THE HASHES, and "Lurker" pays for zone depth. Playing
-//   him in the box switches off both abilities and exposes his two worst
-//   numbers. USER HIM DEEP. Box only on short yardage. This is the single
-//   biggest correction in this refresh.
+// BATES 94 FS (traded to JAX 11/9; kept for the reasoning): the old rule was
+//   user him deep because "Deep In Zone KO" and "Lurker" only fire at depth.
+//   No Falcons DB has an ability now, so the 12/15 plan users Brown deep for
+//   his range (SPD 90, ACC 95) instead.
 // WATTS 79 SS: ZCV 81 (best of any slot candidate) but MCV 72 and AGI/COD
 //   82/82 — 7–9 pts below every corner. Big nickel is a ZONE package. Want
 //   man? Clark Phillips III (MCV 78, ACC 94, COD 90) takes the slot.
 // DEABLO 81: archetype Pass Coverage. TAK 87 / PUR 87 are real, BSH 67 and
 //   STR 69 are not. He is a FREE RUNNER, not a run-stuffer. Keep him clean.
-// HARRIS 72 (Christian Harris, WILL, Run Stopper): PUR 84, the best of any
-//   Falcons LB, on 89 SPD / 93 ACC. Kenny's "chase-down LB" read is correct.
-//   He is also +11 MCV over Andersen — start him, not Andersen.
+// WILL, 12/15: Christian Harris is off the roster. Kendal Daniels (73: PUR
+//   83, TAK 83, SPD 86, ZCV 71, MCV 61) is the WILL and the blitzer on WILL
+//   BLITZ 3. Perkins (67, MCV 53) is a run-down sub only.
 // EBUKAM 76: BSH 80 / STR 83, best edge shed on the roster — but his
 //   archetype is Smaller Speed Rusher, and no Falcon is a Run Stopper. Pair
 //   him WITH Jalon Walker (TAK 84 / PUR 84) on run downs; sit Pearce (BSH 70).
 //
-// ── QB CORRECTION (the old header had this backwards) ──
+// ── QB, 12/15: Tua is off the roster. PENIX 73 is QB1 (THP 92, TAS 87,
+// TAM 83, TAD 79, AWR 72), Dalton 70 the backup. Penix keeps the rhythm game
+// (87 vs Tua's 90 short) and adds the arm, so the shot calls below are more
+// live than the launch note says, still off play-action or a confirmed 1-on-1.
+// The launch note, kept for history:
 // TUA TAGOVAILOA 74 is QB1 on the M27 launch roster; PENIX 72 is the backup.
 // The 8/10 header said "Penix 92 THP / 76 DAC" and built a driven-throw,
 // shot-heavy passing game on it. Wrong quarterback. Tua is TAS 90 / TAM 84 /
@@ -62,7 +72,7 @@
 // traded (8/30, Dexter deal), Andersen released, Walker on IR, Pearce
 // suspended. Live depth chart lives in personnel-falcons.js (9/9). Plan notes
 // now say Bowman for the man slot and Za'Darius Smith for Walker.
-// • START CHRISTIAN HARRIS OVER TROY ANDERSEN. Harris 72 vs Andersen 70, but
+// • (8/19, moot since Harris left) START CHRISTIAN HARRIS OVER TROY ANDERSEN. Harris 72 vs Andersen 70, but
 //   MCV 65 vs 54 and ZCV 65 vs 58. Andersen is the single biggest coverage
 //   hole on the field and a TE seam or back's wheel is a free completion on
 //   him. This is the cheapest fix available to you.
@@ -278,7 +288,7 @@ export const FALCONS_PLAN = {
 
     pressure: [
       { playId: 'falcons-def-2--4--5-over-wide-free-fire-3', name: 'FREE FIRE 3', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Wide-9 speed off the edge, 3-deep parachute' },
-      { playId: 'falcons-def-2--4--5-over-wide-will-blitz-3', name: 'WILL BLITZ 3', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Harris PUR 84 is your best free runner' },
+      { playId: 'falcons-def-2--4--5-over-wide-will-blitz-3', name: 'WILL BLITZ 3', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Daniels PUR 83, TAK 83 is your free runner' },
       { playId: 'falcons-def-2--4--5-over-wide-sam-blitz-3', name: 'SAM BLITZ 3', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Mirror it the other way. Same 3-deep rules' },
       { playId: 'falcons-def-2--4--5-over-wide-double-cb-blitz', name: 'DOUBLE CB BLITZ', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Changeup only. Show it twice a game, no more' },
     ],

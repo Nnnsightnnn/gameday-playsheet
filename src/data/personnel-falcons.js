@@ -15,6 +15,14 @@
 // the live roster hides them; Play Now with injuries off does not. Check the
 // depth chart in-game before assuming Pearce is there.
 //
+// Refreshed again 12/15/26 against EA's Week 14 roster (Dec 10, pulled via
+// madden.tools): every holder's OVR and rating line re-pulled.
+//   - FS Jessie Bates (traded to JAX 11/9), QB Tua Tagovailoa, C Ryan
+//     Neuzil and WILL Christian Harris are no longer on the Falcons roster
+//   + QB1 Michael Penix Jr. (73), C Corey Levin (65), WILL Kendal Daniels (73)
+// Real-life IR (Penix 12/9, Deablo 12/5) does not remove them from the Week
+// 14 game roster; check the in-game depth chart before kickoff.
+//
 // THE DOCTRINE, UPDATED: this repo carried a "personnel-first 3-4" note for
 // the Falcons since 8/06 and corrected it to nickel on 8/14 because there was
 // no nose. Dexter changes the arithmetic without changing the answer: he is a
@@ -30,11 +38,11 @@ export const FALCONS_PERSONNEL = {
   team: 'Atlanta Falcons',
   name: 'Falcons — Madden 27 personnel',
   teamOvr: '81 OVR — 83 offense / 78 defense, 19th in the league',
-  updatedAt: '2026-10-27',
+  updatedAt: '2026-12-15',
 
   doctrine: {
     offense:
-      'Stefanski/Rees wide-zone and play-action, run-first, under center and pistol, heavy 11 and 12 personnel. The identity is Bijan behind Lindstrom, then boot and PA off that action to London. You are not a dropback team — Tua is 69 AWR with 90 short accuracy, which is a rhythm thrower, not a full-field progression reader.',
+      'Stefanski/Rees wide-zone and play-action, run-first, under center and pistol, heavy 11 and 12 personnel. The identity is Bijan behind Lindstrom, then boot and PA off that action to London. You are not a dropback team — Penix is 72 AWR with 87 short accuracy, which is a rhythm thrower with a big arm, not a full-field progression reader.',
     defense:
       'Nickel base (4-2-5) with a five-man odd front as a run-down and pressure package. Ulbrich ran nickel 70% of snaps in New York and is Cover 1 heavy. Your talent is Terrell + a stack of 88–92 speed corners (Bates was traded to JAX 11/9), and as of cutdown day a real nose in Gervon Dexter. Live in five DBs and get Bowman on the grass instead of a third linebacker; bring the odd front out on early downs now that Dexter can anchor it.',
     honest:
@@ -52,7 +60,7 @@ export const FALCONS_PERSONNEL = {
       personnel: '11 / 12',
       job: 'Sell the wide-zone fake, hit the first defined read on time, and get the ball out before the pocket collapses. This job is timing and placement, not creation. You are not asked to hold the ball, and you are not asked to run.',
       ratings: [
-        { key: 'TAS', tier: 'core', conf: 'ea', why: 'Under 20 yards is where this offense lives — boot flats, slants, and the Short Out Elite window to London. Tua is 90 here, his single best throwing trait.' },
+        { key: 'TAS', tier: 'core', conf: 'ea', why: 'Under 20 yards is where this offense lives — boot flats, slants, and the Short Out Elite window to London. Penix is 87 here, second only to his 92 arm.' },
         { key: 'THP', tier: 'core', conf: 'ea', why: 'Ball velocity is literally how fast the window has to close. The deep out and the dig are THP throws, not accuracy throws.' },
         { key: 'BSK', tier: 'support', conf: 'm27', why: 'M27 pockets collapse and most QB abilities are conditioned on being unpressured. Break Sack buys you the half-second to still be a passer.' },
         { key: 'STR', tier: 'support', conf: 'ea', why: 'New in M27: the QB Sneak Meter weighs QB Strength and body weight against the defenders\' shed strength before the snap. This is the first year QB Strength has a documented job.' },
@@ -63,22 +71,22 @@ export const FALCONS_PERSONNEL = {
       ],
       archetype: { name: 'Field General / Strong Arm', keys: ['THP', 'TAS', 'TAM', 'TAD'], conf: 'ea' },
       holder: {
-        name: 'Tua Tagovailoa',
-        ovr: 74,
-        grade: 'fit',
-        line: 'THP 87 · TAS 90 · TAM 84 · TAD 84 · TOR 83 · BSK 79 · AWR 69 · SPD 82',
-        verdict: 'A precise fit for what the scheme asks and a bad fit for anything else. 90 short accuracy runs the boot game; 69 awareness means you must give him defined reads. Do not ask him to work a full field.',
-      },
-      backup: {
         name: 'Michael Penix Jr.',
         ovr: 73,
-        line: 'THP 92 · TAS 86 · TAM 85 · TAD 76 · TOR 74 · SPD 84',
-        verdict: 'The arm, not the accuracy. 92 THP but 76 deep accuracy is a strange combination — he throws it far, not well. Swap to him only if you need to threaten the seam vertically and can live with worse rhythm throws.',
+        grade: 'fit',
+        line: 'THP 92 · TAS 87 · TAM 83 · TAD 79 · TOR 75 · BSK 73 · AWR 72 · SPD 84',
+        verdict: 'QB1 since Tua left the roster, and a good fit for this offense: 87 short accuracy runs the boot game nearly as well as Tua did (90), and 92 THP closes the dig and deep-out windows faster. 72 awareness still means defined reads, not a full field. He went on IR in real life on 12/9; the Week 14 game roster still lists him, so confirm the depth chart in-game.',
+      },
+      backup: {
+        name: 'Andy Dalton',
+        ovr: 70,
+        line: 'THP 87 · TAS 85 · TAM 82 · TAD 77 · TOR 81 · AWR 73 · SPD 73',
+        verdict: 'The veteran backup: less arm and a step down in accuracy at every depth, but 73 awareness is the best in the room. If Penix is out in your mode, stay on the boot and quick game and treat the shot calls as off the sheet.',
       },
       breaks:
-        'Put a creator-style QB in this job and you stop running the ball, which is the actual offense. Put Tua in a dropback game and the 69 awareness shows up as late reads and sacks — the offense does not have the pass protection to survive that.',
+        'Put a creator-style QB in this job and you stop running the ball, which is the actual offense. Put Penix in a dropback game and the 72 awareness shows up as late reads and sacks — the offense does not have the pass protection to survive that.',
       reads: [
-        { when: 'They walk a safety into the box and press your outside receivers', do: 'Cover 1 or Cover 0. Tua is fine here — you have a defined single read. Take the London iso or check to the boot away from the pressure.' },
+        { when: 'They walk a safety into the box and press your outside receivers', do: 'Cover 1 or Cover 0. Penix is fine here — you have a defined single read. Take the London iso or check to the boot away from the pressure.' },
         { when: 'Two-high, both safeties past 12 yards, corners bailing', do: 'The middle is vacated. Run it. This is why the run-first identity exists — the answer to two-high is not a better throw, it is a handoff.' },
         { when: 'You have been sacked twice on the same edge', do: 'Chip block that rusher with the back or the U tight end (M27 lets you assign a chip to any TE/HB route). This is new and it is the direct counter to an elite edge.' },
       ],
@@ -95,7 +103,7 @@ export const FALCONS_PERSONNEL = {
         { key: 'COD', tier: 'core', conf: 'm26', why: 'The one real, published, numeric breakpoint at the position: at 90+ Change of Direction a back executes sharp plant-and-go cuts WITHOUT deceleration. Below 90 the engine blends rounded cut animations and adds latency. This is the rating that makes a zone-cut back work at all.' },
         { key: 'ACC', tier: 'core', conf: 'm26', why: 'Zone running is short-space. How fast he re-reaches top speed out of the cut matters more than how fast he tops out.' },
         { key: 'BTK', tier: 'support', conf: 'm26', why: 'Yards after the fit is broken. 93 on Bijan is why bad blocks still get 4 yards.' },
-        { key: 'JKM', tier: 'support', conf: 'm26', why: 'The finesse win condition. Bijan at 97 with the First One Free X-Factor is a genuinely different button than any other back you will play with.' },
+        { key: 'JKM', tier: 'support', conf: 'm26', why: 'The finesse win condition. Bijan at 98 with the First One Free X-Factor is a genuinely different button than any other back you will play with.' },
       ],
       traps: [
         { key: 'BCV', conf: 'read', why: 'No source in any Madden year has ever verified Ball Carrier Vision does anything for a user-controlled back. M27\'s headline running feature (ML Ball Carrier Pathing) is explicitly AI-ballcarrier-only, which is reason to suspect BCV is user-irrelevant — but EA never links them. Flagged as inference, not fact.' },
@@ -103,15 +111,15 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Elusive Back', keys: ['COD', 'JKM', 'AGI'], conf: 'ea' },
       holder: {
         name: 'Bijan Robinson',
-        ovr: 95,
+        ovr: 97,
         grade: 'fit',
-        line: 'SPD 93 · ACC 92 · AGI 92 · COD 95 · BTK 93 · CAR 91 · JKM 97 · TRK 84 · CTH 75 · CIT 63',
+        line: 'SPD 96 · ACC 93 · AGI 92 · COD 95 · BTK 93 · CAR 91 · JKM 98 · TRK 84 · CTH 75 · CIT 63',
         verdict: 'The best player on the roster and a perfect scheme fit — 95 COD clears the only real threshold at the position with margin. X-Factor "First One Free" boosts fakeout rate on the next juke/spin/hurdle while in the zone. Note the 63 CIT: he is a checkdown and screen back, not a contested-catch receiver.',
       },
       backup: {
         name: 'Brian Robinson Jr.',
         ovr: 78,
-        line: 'SPD 87 · ACC 90 · CAR 94 · TRK 86 · BTK 85 · CTH 65 · CIT 43',
+        line: 'SPD 87 · ACC 90 · CAR 94 · TRK 87 · BTK 85 · CTH 65 · CIT 43',
         verdict: 'Short yardage and four-minute offense only. 43 CIT means never throw him a contested ball — that is a turnover, not an incompletion.',
       },
       breaks:
@@ -140,10 +148,10 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Physical', keys: ['CIT', 'SPC', 'RLS'], conf: 'ea' },
       holder: {
         name: 'Drake London',
-        ovr: 92,
+        ovr: 93,
         grade: 'fit',
-        line: 'CTH 97 · CIT 94 · SPC 95 · RLS 95 · SPD 88 · ACC 92 · AWR 94 · SRR 86 / MRR 85 / DRR 80',
-        verdict: 'Built exactly for this job and for this year\'s catching system — 94 CIT and 95 SPC is a very wide green window on contested throws. 95 Release beats press without help. Superstar abilities: Acrobat, Short Out Elite, Quick Jump. Short Out Elite is the single most callable ability on the roster.',
+        line: 'CTH 97 · CIT 94 · SPC 95 · RLS 94 · SPD 88 · ACC 92 · AWR 97 · SRR 88 / MRR 87 / DRR 83',
+        verdict: 'Built exactly for this job and for this year\'s catching system — 94 CIT and 95 SPC is a very wide green window on contested throws. 94 Release beats press without help. Superstar abilities: Acrobat, Short Out Elite, Quick Jump. Short Out Elite is the single most callable ability on the roster.',
       },
       breaks:
         'Put a speed-only receiver in this job and every backside iso becomes a 50/50 that you lose. Without a winning X, defenses rotate the safety to the field and your run game gets an extra hat in the box.',
@@ -170,10 +178,10 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Deep Threat / Route Runner', keys: ['SPD', 'MRR', 'DRR'], conf: 'ea' },
       holder: {
         name: 'Jahan Dotson',
-        ovr: 73,
+        ovr: 77,
         grade: 'stretch',
-        line: 'SPD 92 · ACC 93 · COD 87 · CTH 83 · CIT 83 · SPC 83 · SRR 72 / MRR 74 / DRR 75',
-        verdict: 'Fast enough, everything else is average. 83 across the catching triad means a normal green window, not a forgiving one — you have to be on time with him in a way you do not with London. This is the roster\'s clearest downgrade from WR1 to WR2.',
+        line: 'SPD 92 · ACC 93 · COD 87 · CTH 84 · CIT 83 · SPC 83 · SRR 76 / MRR 78 / DRR 79',
+        verdict: 'Fast enough, everything else is average. 83 to 84 across the catching triad means a normal green window, not a forgiving one — you have to be on time with him in a way you do not with London. This is the roster\'s clearest downgrade from WR1 to WR2.',
       },
       breaks:
         'This is already a soft spot. If the defense takes London away and your Z cannot win, the offense has no second answer in the passing game and becomes fully run-dependent.',
@@ -236,9 +244,9 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Vertical Threat', keys: ['SPD', 'CIT', 'DRR'], conf: 'ea' },
       holder: {
         name: 'Kyle Pitts Sr.',
-        ovr: 81,
+        ovr: 79,
         grade: 'fit',
-        line: 'SPD 90 · ACC 92 · AGI 80 · CTH 85 · CIT 81 · SPC 87 · SRR 75 / MRR 71 / DRR 66 · AWR 81',
+        line: 'SPD 90 · ACC 92 · AGI 80 · CTH 85 · CIT 81 · SPC 87 · SRR 74 / MRR 69 / DRR 66 · AWR 77',
         verdict: 'The speed is genuinely elite for the position and 87 SPC means he wins the contested vertical ball. The route running is not there — 66 deep route running means he does not separate on nuance, he separates on speed. Run him at the seam, not on option routes.',
       },
       backup: {
@@ -271,7 +279,7 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Blocking', keys: ['RBK', 'PBK', 'IBL'], conf: 'ea' },
       holder: {
         name: 'Charlie Woerner',
-        ovr: 65,
+        ovr: 66,
         grade: 'stretch',
         line: 'SPD 82 — blocking-profile TE',
         verdict: 'Low overall, right job. He exists to make 12 personnel real and to chip the rusher beating Jawaan Taylor. Do not send him on routes.',
@@ -302,10 +310,10 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Pass Protector', keys: ['PBK', 'PBF', 'PBP'], conf: 'ea' },
       holder: {
         name: 'Jake Matthews',
-        ovr: 89,
+        ovr: 87,
         grade: 'fit',
-        line: 'PBK 91 (PBP 93 / PBF 89) · RBK 78 · IBL 85 · STR 86 · AWR 93 · SPD 70',
-        verdict: 'Legitimately good and well-balanced against both rush types. 78 run blocking and 70 speed is the tell: he is a cutoff blocker on wide zone, not a reach blocker. Do not run outside zone to his side and expect him to get there.',
+        line: 'PBK 89 (PBP 91 / PBF 87) · RBK 77 · IBL 85 · STR 86 · AWR 93 · SPD 70',
+        verdict: 'Legitimately good and well-balanced against both rush types. 77 run blocking and 70 speed is the tell: he is a cutoff blocker on wide zone, not a reach blocker. Do not run outside zone to his side and expect him to get there.',
       },
       breaks:
         'Lose him and the offense\'s identity collapses — every backup lineman on this roster is 63–72 OVR. This is the single most injury-sensitive spot on the team after Lindstrom.',
@@ -331,16 +339,16 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Power', keys: ['RBP', 'PBP', 'RBK'], conf: 'ea' },
       holder: {
         name: 'Matthew Bergeron',
-        ovr: 76,
+        ovr: 80,
         grade: 'stretch',
-        line: 'STR 89 · RBK 82 · IBL 86 · PBK 76 · AWR 78 · SPD 63',
-        verdict: 'Strong, slow, adequate. 63 speed is the slowest starter on the line — he cannot reach-block on true wide zone. He is fine on duo and gap, exposed on stretch. Pass protection at 76 is the soft spot on the interior.',
+        line: 'STR 89 · RBK 84 · IBL 88 · PBK 81 · AWR 84 · SPD 63',
+        verdict: 'Strong, slow, adequate. 63 speed is the slowest starter on the line — he cannot reach-block on true wide zone. He is fine on duo and gap, exposed on stretch. Pass protection is up to 81 since Week 1, so the soft spot on the interior is now the center beside him, not him.',
       },
       breaks:
         'A 63-speed guard on outside zone simply does not arrive. Every stretch call to the left is a bet that he gets there, and he usually does not — which is why the gap-scheme half of the playbook matters more than the wide-zone label suggests.',
       reads: [
         { when: 'Stretch left keeps getting strung out', do: 'Stop calling it. Switch to duo or inside zone, where he wins.' },
-        { when: 'You are getting interior pressure on 3rd and long', do: 'Keep the back in. 76 pass block is not surviving a good 3-tech alone.' },
+        { when: 'You are getting interior pressure on 3rd and long', do: 'Keep the back in. Bergeron (81 PBK) holds one-on-one, but Levin at center (72) does not.' },
       ],
     },
     {
@@ -359,11 +367,11 @@ export const FALCONS_PERSONNEL = {
       traps: [],
       archetype: { name: 'Agile', keys: ['RBF', 'PBF', 'IBL'], conf: 'ea' },
       holder: {
-        name: 'Ryan Neuzil',
-        ovr: 82,
-        grade: 'fit',
-        line: 'RBK 89 (RBF 91) · PBK 81 · STR 85 · AWR 91 · SPD 69',
-        verdict: 'Quietly the right body for this offense. 91 run block finesse is exactly the reach-blocking trait wide zone needs, and 91 awareness handles front identification. 81 pass block means he needs help against a real 3-tech.',
+        name: 'Corey Levin',
+        ovr: 65,
+        grade: 'hole',
+        line: 'RBK 69 (RBF 67) · PBK 72 · STR 84 · AWR 73 · SPD 63',
+        verdict: 'Neuzil is off the roster and Levin is the only center left. 67 run block finesse is 24 points below what Neuzil gave wide zone, so the frontside reach at center is now a coin flip, and 72 pass block needs help against any real 3-tech. 84 strength keeps the sneak meter honest. Run duo and gap behind Lindstrom rather than stretch through the middle.',
       },
       breaks:
         'A center who cannot reach turns wide zone into a pile. And with a light interior D-line league-wide, a weak sneak fulcrum costs you the short-yardage downs that keep drives alive.',
@@ -381,24 +389,24 @@ export const FALCONS_PERSONNEL = {
       personnel: 'Every snap',
       job: 'The best offensive lineman on the team, so the run game is built to go behind him. Frontside on duo, puller on gap, and the anchor of the sneak.',
       ratings: [
-        { key: 'RBK', tier: 'core', conf: 'ea', why: '96 overall run block is the highest offensive-line rating on the roster and the reason the run game exists.' },
-        { key: 'RBF', tier: 'core', conf: 'm26', why: '95 finesse means he can actually reach on zone — the only interior lineman who genuinely can.' },
-        { key: 'IBL', tier: 'support', conf: 'ea', why: '91 impact blocking is second-level work; the "Run Protector" superstar ability compounds it.' },
+        { key: 'RBK', tier: 'core', conf: 'ea', why: '97 overall run block is the highest offensive-line rating on the roster and the reason the run game exists.' },
+        { key: 'RBF', tier: 'core', conf: 'm26', why: '96 finesse means he can actually reach on zone. With Neuzil gone he is the only interior lineman above 84 who can.' },
+        { key: 'IBL', tier: 'support', conf: 'ea', why: '94 impact blocking is second-level work; the "Run Protector" superstar ability compounds it.' },
       ],
       traps: [],
       archetype: { name: 'Power / Agile', keys: ['RBK', 'RBP', 'RBF'], conf: 'ea' },
       holder: {
         name: 'Chris Lindstrom',
-        ovr: 93,
+        ovr: 94,
         grade: 'fit',
-        line: 'RBK 96 (RBP 92 / RBF 95) · PBK 83 (PBP 86 / PBF 81) · IBL 91 · STR 92 · AWR 97 · SPD 76',
-        verdict: 'Elite, and the reason to run right despite the tackle next to him being the roster\'s weak link. Superstar abilities Tough Nut and Run Protector. Note 81 pass block finesse — a speed rusher inside on a stunt is his one hole.',
+        line: 'RBK 97 (RBP 93 / RBF 96) · PBK 84 (PBP 87 / PBF 82) · IBL 94 · STR 92 · AWR 98 · SPD 76',
+        verdict: 'Elite, and the reason to run right despite the tackle next to him being the roster\'s weak link. Superstar abilities Tough Nut and Run Protector. Note 82 pass block finesse — a speed rusher inside on a stunt is his one hole.',
       },
       breaks:
-        'This is the run game. If he goes down, the identity of the offense goes with him and you become a 74-OVR quarterback trying to throw your way through games.',
+        'This is the run game. If he goes down, the identity of the offense goes with him and you become a 73-OVR quarterback trying to throw your way through games.',
       reads: [
         { when: 'They are slanting the interior line away from him', do: 'Run right at the slant with a gap scheme — he wins the down block and the slant takes the defender out of the play for you.' },
-        { when: 'Stunts are getting home up the middle', do: '81 PBF is the leak. Keep a back in on the strong side or slide the protection right.' },
+        { when: 'Stunts are getting home up the middle', do: '82 PBF is the leak. Keep a back in on the strong side or slide the protection right.' },
       ],
     },
     {
@@ -453,8 +461,8 @@ export const FALCONS_PERSONNEL = {
         name: 'Samson Ebukam',
         ovr: 76,
         grade: 'stretch',
-        line: 'SPD 83 · ACC 86 · FMV 78 · PMV 67 · BSH 80 · STR 83 · TAK 82 · MCV 41',
-        verdict: 'The speed-rusher job by default, 9/9: Pearce is suspended eight games and Walker is on IR, so Ebukam is the best finesse move left on the roster (78 FMV, and 67 PMV says never bull with him). He is slower off the ball than the two rookies were, which is why this drops from fit to stretch. Same rule as before: he rushes, he does not drop.',
+        line: 'SPD 83 · ACC 87 · FMV 79 · PMV 68 · BSH 80 · STR 83 · TAK 82 · MCV 48',
+        verdict: 'The speed-rusher job by default, 9/9: Pearce is suspended eight games and Walker is on IR, so Ebukam is the best finesse move left on the roster (79 FMV, and 68 PMV says never bull with him). He is slower off the ball than the two rookies were, which is why this drops from fit to stretch. Same rule as before: he rushes, he does not drop.',
       },
       backup: {
         name: 'James Pearce Jr. (suspended)',
@@ -489,19 +497,19 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Run Stopper', keys: ['BSH', 'TAK', 'PRC'], conf: 'read' },
       holder: {
         name: 'Za\'Darius Smith',
-        ovr: 75,
+        ovr: 77,
         grade: 'fit',
-        line: 'STR 86 · BSH 78 · TAK 81 · PUR 85 · PMV 78 · FMV 72 · SPD 80 · MCV 46 · ZCV 57 · 275 lb',
-        verdict: 'Signed 8/18 and the first edge on this roster EA labels a Power Rusher instead of a Smaller Speed Rusher. 86 strength is the highest of any Falcons edge and the point-of-attack number this job is built on; 78 PMV means he bull-rushes, which is exactly what you want from the strong side. 80 speed is the ceiling: he sets the edge, he does not chase.',
+        line: 'STR 86 · BSH 78 · TAK 82 · PUR 85 · PMV 80 · FMV 74 · SPD 80 · MCV 46 · ZCV 57 · 275 lb',
+        verdict: 'Signed 8/18 and the first edge on this roster EA labels a Power Rusher instead of a Smaller Speed Rusher. 86 strength is the highest of any Falcons edge and the point-of-attack number this job is built on; 80 PMV means he bull-rushes, which is exactly what you want from the strong side. 80 speed is the ceiling: he sets the edge, he does not chase.',
       },
       alt: {
         name: 'Cameron Thomas',
-        ovr: 70,
-        line: 'TAK 83 · PUR 82 · BSH 75 · PMV 73 · SPD 80 · ACC 83 · MCV 25 · ZCV 35',
+        ovr: 74,
+        line: 'TAK 83 · PUR 82 · BSH 75 · PMV 77 · SPD 78 · ACC 83 · MCV 25 · ZCV 35',
         verdict: 'Second power body, and the one to pair with Za\'Darius when you want two run-down edges in the odd front and are willing to give up the pass rush entirely. 25 man coverage is the lowest on the team: never let a call drop him.',
       },
       breaks:
-        'Play two pure speed rushers at once on early downs and you have no edge — outside zone and the toss game will run you out of the building. Za\'Darius is the first edge here who is built for the job rather than assigned to it. The honest ceiling is the other direction now: with Pearce out, your edge rush is Ebukam\'s 78 FMV and nothing else, so the pressure has to come from Dexter inside or from a blitz.',
+        'Play two pure speed rushers at once on early downs and you have no edge — outside zone and the toss game will run you out of the building. Za\'Darius is the first edge here who is built for the job rather than assigned to it. The honest ceiling is the other direction now: with Pearce out, your edge rush is Ebukam\'s 79 FMV and nothing else, so the pressure has to come from Dexter inside or from a blitz.',
       reads: [
         { when: 'They are running outside zone to his side and gaining', do: 'Set Gap Integrity to Conservative. That makes defenders shed toward their assigned gap instead of anywhere, which trades big wins for fewer explosive runs.' },
         { when: 'It is third and long', do: 'Sub him out for Pearce if the mode lets you use him (FMV 81); otherwise slide Ebukam to the strong side and bring Zach Harrison (ACC 87) off the weak edge. Edge-setting has no value on a passing down.' },
@@ -527,10 +535,10 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Power Rusher', keys: ['PMV', 'TAK', 'PUR'], conf: 'ea' },
       holder: {
         name: 'Brandon Dorlus',
-        ovr: 73,
-        grade: 'hole',
-        line: 'STR 84 · BSH 79 · PMV 77 · FMV 72 · TAK 79 · SPD 77',
-        verdict: 'The best interior finesse rusher on the roster, and he is 73 overall. Adequate, not disruptive. Dexter can flip to this spot on passing downs (81 PMV), which is a better pocket-collapse than Dorlus gives you, but then nobody is anchoring the A-gap.',
+        ovr: 77,
+        grade: 'stretch',
+        line: 'STR 84 · BSH 79 · PMV 83 · FMV 79 · TAK 79 · SPD 77',
+        verdict: 'Up from 73 to 77 since Week 1, with 83 power moves and 79 finesse, which takes this spot from a hole to a stretch. Still not disruptive on his own. Dexter can flip here on passing downs (85 PMV) for a better pocket-collapse, but then nobody is anchoring the A-gap.',
       },
       backup: {
         name: 'Zach Harrison',
@@ -539,7 +547,7 @@ export const FALCONS_PERSONNEL = {
         verdict: 'A converted edge filed at DT: the most acceleration on the interior and 78 PMV. The passing-down 3-tech when you want Dexter to stay at nose. Do not ask him to hold a double.',
       },
       breaks:
-        'A 73 at 3-tech means the guard wins most reps, which means the pocket never collapses inside, which means the quarterback steps up and away from Pearce. Your entire pass rush is edge-dependent as a result.',
+        'A 77 at 3-tech means the guard still wins too many reps, which means the pocket never collapses inside, which means the quarterback steps up and away from Pearce. Your entire pass rush is edge-dependent as a result.',
       reads: [
         { when: 'The quarterback keeps stepping up and completing', do: 'Your interior is losing. Bring an A-gap blitz or a linebacker mug instead of expecting four to get there.' },
         { when: 'They are running duo / inside zone repeatedly for 4+', do: 'The interior is getting displaced. Commit a safety to the box or check to a heavier front — this front cannot hold with four.' },
@@ -562,10 +570,10 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Nose Tackle', keys: ['BSH', 'TAK', 'PRC'], conf: 'ea' },
       holder: {
         name: 'Gervon Dexter Sr.',
-        ovr: 79,
+        ovr: 82,
         grade: 'stretch',
-        line: 'STR 85 · BSH 81 · TAK 87 · PMV 81 · PRC 81 · AWR 85 · IBL 89 · SPD 76 · 6\'6" 326 lb',
-        verdict: 'Acquired from Chicago on cutdown day (8/30) for Clark Phillips and a fifth, and he is the whole reason the odd front is back on the table: 326 pounds, 81 block shedding, 87 tackle, and 81 play recognition hit all three legs of EA\'s nose triad. Stretch rather than fit only because EA files him as a Power Rusher (81 PMV), not a two-gap nose, so he wins by penetrating rather than by holding a double still. Best interior lineman on the roster by five points.',
+        line: 'STR 85 · BSH 85 · TAK 87 · PMV 85 · PRC 82 · AWR 86 · IBL 89 · SPD 76 · 6\'6" 326 lb',
+        verdict: 'Acquired from Chicago on cutdown day (8/30) for Clark Phillips and a fifth, and he is the whole reason the odd front is back on the table: 326 pounds, 85 block shedding, 87 tackle, and 82 play recognition hit all three legs of EA\'s nose triad. Stretch rather than fit only because EA files him as a Power Rusher (81 PMV), not a two-gap nose, so he wins by penetrating rather than by holding a double still. Best interior lineman on the roster by five points.',
       },
       backup: {
         name: 'Da\'Shawn Hand',
@@ -595,28 +603,28 @@ export const FALCONS_PERSONNEL = {
         { key: 'MCV', tier: 'support', conf: 'm27', why: 'Match coverage converts zone responsibility into man responsibility. In Cover 3 Match your MIKE\'s Man Coverage goes live whether you planned for it or not.' },
       ],
       traps: [
-        { key: 'POW', conf: 'm26', why: 'Same trap as the edge — Hit Power is fumble and injury only. Deablo\'s 89 POW looks great and does not help him make the tackle.' },
+        { key: 'POW', conf: 'm26', why: 'Same trap as the edge — Hit Power is fumble and injury only. Deablo\'s 88 POW looks great and does not help him make the tackle.' },
         { key: 'PUR', conf: 'm26', why: 'Pursuit and Play Recognition are effectively CPU-only for the linebacker you personally control. Also worth knowing: Madden\'s own "Field General" archetype label claims PRC/PUR/TAK, but lab testing found the actual top gainers were ZCV/AWR/TAK. The labels lie.' },
       ],
       archetype: { name: 'Pass Coverage', keys: ['ZCV', 'MCV', 'TAK'], conf: 'ea' },
       holder: {
         name: 'Divine Deablo',
-        ovr: 81,
+        ovr: 77,
         grade: 'fit',
-        line: 'SPD 88 · ZCV 78 · MCV 72 · POW 89 · TAK 87 · BSH 67 · PRC 81',
-        verdict: 'A converted safety, which is exactly right for a nickel base. 88 speed and 78 zone coverage make him playable in space; 67 block shedding means he cannot take on a guard. Keep him clean and he is good. Let him get blocked and he disappears.',
+        line: 'SPD 88 · ZCV 75 · MCV 69 · POW 88 · TAK 87 · BSH 67 · PRC 73',
+        verdict: 'A converted safety, which is exactly right for a nickel base. 88 speed and 75 zone coverage make him playable in space (down from 78 since Week 1); 67 block shedding means he cannot take on a guard. Keep him clean and he is good. Let him get blocked and he disappears.',
       },
       backup: {
-        name: 'Christian Harris',
-        ovr: 72,
-        line: 'SPD 89 · ACC 93 · POW 86 · MCV 65 · ZCV 65 · AWR 72',
-        verdict: 'Fast, cannot cover. 65/65 is the tell — he is a run-down body only.',
+        name: 'Brian Asamoah II',
+        ovr: 66,
+        line: 'SPD 86 · ACC 92 · POW 85 · MCV 64 · ZCV 61 · AWR 67',
+        verdict: 'Harris is off the roster, so Asamoah is the next MIKE. Fast, cannot cover: 64/61 is the tell, and he is a run-down body only. Deablo went on IR in real life on 12/5; if your mode hides him, this is who plays.',
       },
       breaks:
         'With 67 block shedding, the failure mode is not missing tackles — it is never arriving. If your nose does not occupy the double, Deablo gets climbed to and the run hits the second level clean.',
       reads: [
-        { when: 'Tight end seams are open all game', do: 'This is your structural weakness — Deablo at 78 ZCV is the ONLY linebacker who can cover, and the rookie Daniels is 68. Get a safety over the seam or play more two-high.' },
-        { when: 'A back is beating him on a wheel route', do: 'Match coverage just made it a man rep at 72 MCV. Change the call or user him yourself.' },
+        { when: 'Tight end seams are open all game', do: 'This is your structural weakness — Deablo (75 ZCV) and the rookie Daniels (71) are the only linebackers who can cover at all. Get a safety over the seam or play more two-high.' },
+        { when: 'A back is beating him on a wheel route', do: 'Match coverage just made it a man rep at 69 MCV. Change the call or user him yourself.' },
       ],
     },
     {
@@ -633,28 +641,28 @@ export const FALCONS_PERSONNEL = {
         { key: 'ZCV', tier: 'support', conf: 'm26', why: 'The number that tells you when to take him off the field. Under 65 means you are giving up the flat.' },
       ],
       traps: [
-        { key: 'POW', conf: 'm26', why: 'Daniels\' 79 and Harris\'s 86 Hit Power are OVR, not production.' },
+        { key: 'POW', conf: 'm26', why: 'Daniels\' 79 and Perkins\' 76 Hit Power are OVR, not production.' },
       ],
       archetype: { name: 'Run Stopper', keys: ['POW', 'PUR', 'TAK'], conf: 'ea' },
       holder: {
-        name: 'Christian Harris',
-        ovr: 72,
+        name: 'Kendal Daniels (R)',
+        ovr: 73,
         grade: 'fit',
-        line: 'SPD 89 · ACC 93 · PUR 84 · TAK 78 · MCV 65 · ZCV 65',
-        verdict: 'Harris starts here. He and the rookie Daniels are the two Falcons linebackers EA labels Run Stopper, and PUR 84 is the highest pursuit number in the room — the chase-down player this job describes. Andersen (54 MCV) was released 8/7, which removed the worst coverage number that could have been on your field.',
+        line: 'SPD 86 · ACC 88 · PUR 83 · TAK 83 · BSH 67 · MCV 61 · ZCV 71 · POW 79',
+        verdict: 'Daniels starts now that Harris is off the roster, and he has grown into it: 69 to 73 since Week 1, 83 pursuit and 83 tackle on 86 speed, and 71 zone that is second only to Deablo in the room. The fourth-round 6\'5" converted safety is the chase-down player this job describes. 61 man coverage is still the hole, so keep him off a back in man.',
       },
       alt: {
-        name: 'Kendal Daniels (R)',
-        ovr: 69,
-        line: 'SPD 86 · ACC 88 · PUR 83 · TAK 81 · BSH 66 · MCV 58 · ZCV 68 · POW 79',
-        verdict: 'Fourth-round rookie, 6\'5" converted safety. Against Harris he gives back 3 speed and 7 man coverage but is 3 better in zone and 3 better as a tackler. The right third linebacker for the odd front on run downs; the wrong one in any man call.',
+        name: 'Harold Perkins Jr. (R)',
+        ovr: 67,
+        line: 'SPD 88 · ACC 91 · PUR 83 · TAK 78 · BSH 66 · MCV 53 · ZCV 61 · POW 76',
+        verdict: 'Faster than Daniels with the same 83 pursuit, but 53 man and 61 zone make him a run-down and blitz body only. The early-down sub when Daniels needs a breather, never a coverage call.',
       },
       breaks:
-        'Play the third linebacker in coverage and the offense will find him. Daniels at 58 man is a free first down on a back on a wheel; Harris at 65/65 is not good coverage either, but it is the difference between a hole and a soft spot. Neither belongs on the field on third and six.',
+        'Play the third linebacker in coverage and the offense will find him. Daniels at 61 man is a free first down on a back on a wheel, and Perkins at 53 is worse. Neither belongs on the field on third and six.',
       reads: [
         { when: 'They go to 11 personnel on 3rd and 6+', do: 'Sub the second linebacker out entirely for a sixth defensive back. This is a dime situation, not a linebacker situation, regardless of which of the two is on the field.' },
         { when: 'They are running outside zone away from him', do: 'His speed is the answer — set Defender Aggression to Aggressive so he plays downhill, and accept the play-action risk.' },
-        { when: 'You are blitzing an off-ball linebacker', do: 'Send Harris. PUR 84 on 89 speed is your best free runner, and the 2-4-5 Over Wide WILL BLITZ 3 call is built for exactly this.' },
+        { when: 'You are blitzing an off-ball linebacker', do: 'Send Daniels. PUR 83 and TAK 83 on 86 speed make him your best free runner off the ball, and the 2-4-5 Over Wide WILL BLITZ 3 call is built for exactly this.' },
       ],
     },
     {
@@ -678,8 +686,8 @@ export const FALCONS_PERSONNEL = {
         name: 'A.J. Terrell Jr.',
         ovr: 88,
         grade: 'fit',
-        line: 'PRS 95 · ZCV 91 · MCV 87 · SPD 91 · ACC 91 · AGI 89 · AWR 91 · PRC 92 · TAK 63',
-        verdict: 'Ideal for this year\'s system — 95 press is the highest-leverage number on your defense given the jostle rework, and 91/87 coverage means he plays either scheme. Superstar abilities: Inside Shade, Deep Route KO, Deep Out Zone KO. 63 tackle means he is not your run-support corner.',
+        line: 'PRS 95 · ZCV 89 · MCV 87 · SPD 91 · ACC 91 · AGI 89 · AWR 91 · PRC 92 · TAK 63',
+        verdict: 'Ideal for this year\'s system — 95 press is the highest-leverage number on your defense given the jostle rework, and 89/87 coverage means he plays either scheme. Superstar abilities: Inside Shade, Deep Route KO, Deep Out Zone KO. 63 tackle means he is not your run-support corner.',
       },
       breaks:
         'A corner who cannot press in Madden 27 gives up the release for free, and the route is won at the line before coverage ever matters. Terrell at 95 press is the one piece of this defense that is genuinely above the meta.',
@@ -708,15 +716,15 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Zone CB', keys: ['ZCV', 'PRS', 'PRC'], conf: 'ea' },
       holder: {
         name: 'Mike Hughes',
-        ovr: 75,
+        ovr: 74,
         grade: 'fit',
-        line: 'SPD 88 · AGI 90 · PRS 82 · ZCV 78 · MCV 73',
-        verdict: 'The right profile for the job — 82 press and 78 zone with the zone number ahead of the man number. Play him in zone and he is fine; ask him to travel in man and he is not Terrell.',
+        line: 'SPD 88 · AGI 90 · PRS 82 · ZCV 75 · MCV 70',
+        verdict: 'The right profile for the job — 82 press and 75 zone with the zone number ahead of the man number. Play him in zone and he is fine; ask him to travel in man and he is not Terrell. Henderson has caught him in coverage (76/74) but not in press (71), which is why Hughes keeps the job.',
       },
       backup: {
         name: 'C.J. Henderson',
-        ovr: 70,
-        line: 'SPD 91 · ACC 90 · AGI 88 · COD 87 · PRS 71 · ZCV 70 · MCV 69',
+        ovr: 74,
+        line: 'SPD 91 · ACC 90 · AGI 88 · COD 87 · PRS 71 · ZCV 76 · MCV 74',
         verdict: 'Phillips went to Chicago in the Dexter trade (8/30), and Henderson is what is left: 91 speed and a 71 press that is only fair. The trade cost you your man-on-both-sides option; Avieon Terrell (75) is now the better fourth corner and Henderson is the speed-only body for a burner matchup.',
       },
       breaks:
@@ -759,7 +767,7 @@ export const FALCONS_PERSONNEL = {
       breaks:
         'The alternative to this role is a third linebacker, and your third linebacker is 58 zone coverage. That is the whole argument for nickel as base on this roster. Getting the slot wrong means you are choosing between a green corner and an unplayable linebacker.',
       reads: [
-        { when: 'They come out in 11 personnel', do: 'He is on the field. Do not check to base — that puts a rookie linebacker (Daniels, 58 MCV) in coverage.' },
+        { when: 'They come out in 11 personnel', do: 'He is on the field. Do not check to base — that puts a rookie linebacker (Daniels, 61 MCV) in coverage.' },
         { when: 'They are running at him with a tight end lead', do: 'This is the run-support cost. Bring Watts down as an extra body rather than replacing him.' },
         { when: 'Their slot is winning on option routes', do: '70 awareness is being exploited. Bracket with the safety or put Avieon Terrell in the slot instead.' },
       ],
@@ -907,7 +915,7 @@ export const FALCONS_PERSONNEL = {
       phase: 'Pre-snap read',
       side: 'offense',
       tell: 'One safety in the middle, corners pressed',
-      fix: 'Cover 1 or Cover 0. Tua is at his best here because the read is defined. Take the London iso or get out on the boot away from the pressure.',
+      fix: 'Cover 1 or Cover 0. Penix is at his best here because the read is defined. Take the London iso or get out on the boot away from the pressure.',
       conf: 'read',
     },
     {
@@ -971,7 +979,7 @@ export const FALCONS_PERSONNEL = {
       phase: 'Between plays',
       side: 'defense',
       tell: 'The tight end seam is open every snap',
-      fix: 'This is the structural weakness — Deablo (78 ZCV) is your only linebacker who can cover and the rookie Daniels is 68. Either get a safety over the seam or play two-high. You cannot fix this with a linebacker on the roster.',
+      fix: 'This is the structural weakness — Deablo (75 ZCV) and the rookie Daniels (71) are the only linebackers who can cover at all. Either get a safety over the seam or play two-high. You cannot fix this with a linebacker on the roster.',
       conf: 'read',
     },
     {
