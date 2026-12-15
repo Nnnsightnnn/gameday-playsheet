@@ -9,8 +9,8 @@ IndexedDB in the browser. Live at https://nnnsightnnn.github.io/gameday-playshee
 
 This repo is the lab for Kenny's goal of elite Madden and CFB play, coached as
 deliberate practice: one concept installed per week, tested in a game,
-reviewed in the daily note. Current teams: Ole Miss (CFB 27) and the Falcons
-(Madden 27, a nickel 4-2-5 team with a five-man odd front as a package; the
+reviewed in the daily note. Current teams: Ole Miss and Iowa (CFB 27) and the
+Falcons (Madden 27, a nickel 4-2-5 team with a five-man odd front as a package; the
 launch roster does not support a personnel-first 3-4, see
 `src/data/personnel-falcons.js`). The instrument is only useful if results get
 logged, so if work here keeps adding lenses without a debrief being recorded,
@@ -66,25 +66,8 @@ Offense/Defense tabs are hidden on `coverage`, `trends`, `skills`,
 lazy-fetched per game and the call sheet is stored per game so the two never
 clobber each other.
 
-```
-src/
-  App.jsx            shell
-  index.css          all styling, hand-written, banner-comment sections
-  components/        laminated/ planner/ coverage/ trends/ skills/ personnel/ packages/
-  lib/
-    db.js            Dexie schema (currently v14) and every persistence helper
-    coverage/        pure engine (coverages, engine, formations, concepts, lessons, glossary)
-    field/           pure engine (formationFactory, featureExtraction, matchingEngine, rulesEngine)
-    personnel/       pure engine (roleModel)
-    skills/          debrief ranking
-    packages/        pure engine (vocab, metas, engine)
-  data/              situations, seed, skills, gameplans-*, personnel-*, personnelPlans
-  hooks/             useFormationEditor, usePointerDrag
-public/data/         playbooks.json (M27), playbooks-cfb27.json, formation-library.json, trends.json
-public/gameplan-*.html   team guides served on Pages, byte-identical to docs/
-docs/                per-team guides (.md source + .html)
-tools/scraper/       Python scrapers (huddle.gg, cfb.fan)
-```
+`public/gameplan-*.html` team guides are served on Pages and must stay
+byte-identical to their copies in `docs/`.
 
 A new view goes in `src/components/<feature>/` and its pure logic in
 `src/lib/<feature>/`. Components stay presentational; the engines are testable
