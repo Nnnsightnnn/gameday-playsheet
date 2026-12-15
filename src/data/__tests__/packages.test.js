@@ -113,11 +113,12 @@ describe('defensive packages are real disguises', () => {
     expect(pkg.user.length).toBeGreaterThan(20)
   })
 
-  // Football: Bates is a zone safety whose abilities only fire deep. A
-  // package that users him in the box throws those away (Falcons plan header).
-  it.each(def)('$name users Bates deep, never in the box', (pkg) => {
+  // Football: Bates was traded to JAX (11/9). The user is now Sydney Brown,
+  // the range safety (SPD 90, ACC 95) whose ZCV 66 matters least under the
+  // stick, so he plays deep and Watts takes the CPU job (Falcons plan).
+  it.each(def)('$name users Brown deep, never in the box', (pkg) => {
     if (!pkg.id.startsWith('falcons')) return
-    expect(pkg.user).toMatch(/^FS Bates/)
+    expect(pkg.user).toMatch(/^FS Brown/)
   })
 
   // Ghost Zero only works if the rush the offense prepares for never comes.

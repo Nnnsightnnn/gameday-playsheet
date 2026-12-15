@@ -36,7 +36,7 @@ export const FALCONS_PERSONNEL = {
     offense:
       'Stefanski/Rees wide-zone and play-action, run-first, under center and pistol, heavy 11 and 12 personnel. The identity is Bijan behind Lindstrom, then boot and PA off that action to London. You are not a dropback team — Tua is 69 AWR with 90 short accuracy, which is a rhythm thrower, not a full-field progression reader.',
     defense:
-      'Nickel base (4-2-5) with a five-man odd front as a run-down and pressure package. Ulbrich ran nickel 70% of snaps in New York and is Cover 1 heavy. Your talent is Bates + Terrell + a stack of 88–92 speed corners, and as of cutdown day a real nose in Gervon Dexter. Live in five DBs and get Bowman on the grass instead of a third linebacker; bring the odd front out on early downs now that Dexter can anchor it.',
+      'Nickel base (4-2-5) with a five-man odd front as a run-down and pressure package. Ulbrich ran nickel 70% of snaps in New York and is Cover 1 heavy. Your talent is Terrell + a stack of 88–92 speed corners (Bates was traded to JAX 11/9), and as of cutdown day a real nose in Gervon Dexter. Live in five DBs and get Bowman on the grass instead of a third linebacker; bring the odd front out on early downs now that Dexter can anchor it.',
     honest:
       'The single biggest lie you could tell yourself with this roster used to be that it is a 3-4, because you had no nose tackle. Dexter fixes exactly one spot: he is the nose, and the odd front is playable on first and second down. It is still not your base. The second DT is Hand at 74, and the edges you actually have this week (Ebukam, Za\'Darius Smith, Cameron Thomas) are 25 to 57 in coverage, so any 3-4 call that drops an edge gives away a zone. Use the odd front as a package, never as your base.',
   },
@@ -771,7 +771,7 @@ export const FALCONS_PERSONNEL = {
       slot: 'FS',
       name: 'Single-high backstop / robber',
       personnel: 'Nickel base — every snap',
-      job: 'Play the deep middle in Cover 1 and Cover 3, or rob the intermediate window. He is the best player on your defense, so the coverage should be built to put him where the ball is going.',
+      job: 'Play the deep middle in Cover 1 and Cover 3, or rob the intermediate window. Since the Bates trade this is the player you user, because the safety on the field here is the one whose ratings need your reads most.',
       ratings: [
         { key: 'ZCV', tier: 'core', conf: 'ea', why: 'First attribute of EA\'s Zone Safety archetype triad. Everything behind the coverage is his, so the zone number is the position.' },
         { key: 'PRC', tier: 'core', conf: 'ea', why: 'Second attribute. The deep safety has to diagnose before he moves — a step late from the middle of the field is a touchdown.' },
@@ -782,17 +782,16 @@ export const FALCONS_PERSONNEL = {
       ],
       archetype: { name: 'Zone Safety', keys: ['ZCV', 'PRC', 'PUR'], conf: 'ea' },
       holder: {
-        name: 'Jessie Bates III',
-        ovr: 94,
-        grade: 'fit',
-        line: 'ZCV 93 · MCV 85 · PRC 95 · AWR 96 · PUR 93 · SPD 90 · POW 85 · TAK 81 · PRS 66',
-        verdict: 'The best defender on the roster and a perfect match for the archetype — 93 zone, 95 recognition, 93 pursuit is EA\'s exact triad, maxed. X-Factor "Shutdown" tightens coverage and adds interceptions on contested catches while in the zone. Superstars: Deep In Zone KO and Lurker. Lurker plus 95 PRC in a robber look is genuinely punishing.',
+        name: 'Sydney Brown',
+        ovr: 73,
+        grade: 'hole',
+        line: 'ZCV 66 · PRC 72 · PUR 75 · AWR 74 · MCV 71 · SPD 90 · ACC 95 · JMP 94 · POW 85',
+        verdict: 'Jessie Bates III was traded to Jacksonville on 11/9, and nobody left plays this job well for the CPU. Brown is the hole on the triad (ZCV 66, PRC 72, Sub-Par in every Cover 2, 3 and 4 fit), but he has the best range in the room (SPD 90, ACC 95, JMP 94), and that is what survives when you user him. Your reads replace his recognition. Set him at FS on the depth chart; EA lists him SS.',
       },
       breaks:
-        'Waste him in a two-deep shell where he never sees the ball and you have benched your best player. The whole point of a 95-PRC safety is putting him where he can diagnose and jump a route.',
+        'Leave him to the CPU in a deep half and his 66 zone number is the window the offense throws into. This is the spot you user; if you switch off him mid-play, the coverage has no backstop.',
       reads: [
-        { when: 'The offense keeps working the intermediate middle', do: 'This is the Lurker window. Play him as a robber in Cover 1 and let 95 recognition eat.' },
-        { when: 'Bates is Hot (X-Factor active)', do: 'New in M27 — X-Factors only activate when a player is HOT, and shut off when he goes Cold. Get him a play early (a hit, a PBU) to switch Shutdown on, and be aware that a bad play turns it off.' },
+        { when: 'The offense keeps working the intermediate middle', do: 'No Lurker on the roster now, so the robbing is your stick. Cover 1 Robber with Brown usered at 10-12 yards, and never chase deep from there.' },
         { when: 'They are attacking deep outside on both sides', do: 'Single-high is the wrong shell. Go two-high and accept the lighter box — you do not have the corners to leave both alone.' },
       ],
     },
@@ -807,7 +806,7 @@ export const FALCONS_PERSONNEL = {
       ratings: [
         { key: 'PRC', tier: 'core', conf: 'ea', why: 'In EA\'s Run Support Safety triad and in the Hybrid triad. Recognition is what lets him trigger downhill without being wrong.' },
         { key: 'TAK', tier: 'core', conf: 'ea', why: 'Third attribute of the Run Support triad — he is a tackler in the box, not a hitter.' },
-        { key: 'ZCV', tier: 'support', conf: 'ea', why: 'Enough coverage to not be a liability when he drops. Watts at 81 clears this.' },
+        { key: 'ZCV', tier: 'support', conf: 'ea', why: 'Enough coverage to not be a liability when he drops. Watts at 78 clears this.' },
       ],
       traps: [
         { key: 'POW', conf: 'ea', why: 'The one place Hit Power is legitimately an EA key attribute — the Run Support Safety triad. Even here, Tackle decides the connection and Power only decides the fumble.' },
@@ -815,16 +814,16 @@ export const FALCONS_PERSONNEL = {
       archetype: { name: 'Run Support / Hybrid', keys: ['PRC', 'POW', 'TAK'], conf: 'ea' },
       holder: {
         name: 'Xavier Watts',
-        ovr: 79,
+        ovr: 77,
         grade: 'fit',
-        line: 'SPD 86 · ZCV 81 · MCV 72 · AWR 81 · PRC 78 · POW 78',
-        verdict: 'Solid and versatile. 81 zone coverage means he can play deep in a two-high shell, which is what makes the Bates/Watts pairing work — you can rotate either one down without telling the offense which.',
+        line: 'SPD 86 · ZCV 78 · MCV 72 · AWR 80 · PRC 77 · POW 78',
+        verdict: 'Solid and versatile, and since the Bates trade the best coverage safety you have: 78 zone, 80 awareness, and the only Falcons safety EA rates Good in Cover 3 and Cover 4. That is why he stays on the CPU while you user Brown: he takes the second deep spot or the curl-flat without help.',
       },
       backup: {
-        name: 'Sydney Brown',
-        ovr: 72,
-        line: 'SPD 90 · ACC 95 · POW 85 · MCV 71 · ZCV 66 · TAK 64 · AWR 71',
-        verdict: 'Acquired from Philadelphia in March. 95 acceleration and 85 hit power is the profile of a blitzing dime safety, and 64 tackle is the reason he is not the box safety. Use him as the sixth DB on the DBL SAFETY BLITZ calls, not as Watts\' replacement.',
+        name: 'DeMarcco Hellams',
+        ovr: 69,
+        line: 'TAK 76 · POW 84 · STR 70 · PRC 67 · ZCV 65 · SPD 87',
+        verdict: 'Brown moved to FS as your user after the Bates trade, so Hellams is the next box body. 76 tackle and 84 hit power fit the Run Support triad; 67 recognition and 65 zone mean he triggers late and cannot carry a tight end. Spot duty, not a starter.',
       },
       breaks:
         'This roster has no nose tackle, which means the eighth defender in the box is not optional against a good run team. If he cannot fill, inside zone runs forever.',
@@ -885,8 +884,8 @@ export const FALCONS_PERSONNEL = {
     {
       step: 7,
       title: 'Check your abilities, then check who is Hot',
-      do: 'You have exactly five players with any ability: Bijan (X: First One Free), Bates (X: Shutdown), London, A.J. Terrell, Lindstrom. Know all five cold.',
-      why: 'New in Madden 27: X-Factors only fire when the player is HOT, and shut off when he goes Cold. An ability-dependent player is now conditional; a raw-ratings player is not. Get Bijan and Bates an early touch or an early play.',
+      do: 'You have exactly three players with any ability (EA Week 14 roster): Bijan (X: First One Free), London, Lindstrom. Bates (X: Shutdown) was traded to JAX 11/9, and A.J. Terrell lists none. Know all three cold.',
+      why: 'New in Madden 27: X-Factors only fire when the player is HOT, and shut off when he goes Cold. An ability-dependent player is now conditional; a raw-ratings player is not. Get Bijan an early touch.',
       conf: 'ea',
     },
   ],
@@ -994,9 +993,9 @@ export const FALCONS_PERSONNEL = {
     {
       id: 'ig.hot',
       phase: 'By drive',
-      side: 'defense',
-      tell: 'Bates has not made a play yet',
-      fix: 'His X-Factor is off. Madden 27 requires a player to be HOT before an X-Factor activates, and it shuts off when he goes Cold. Get him involved early — a robber look where 95 recognition can produce a PBU is the cheapest way to switch Shutdown on.',
+      side: 'offense',
+      tell: 'Bijan has not had a touch yet',
+      fix: 'His X-Factor is off. Madden 27 requires a player to be HOT before an X-Factor activates, and it shuts off when he goes Cold. Since the Bates trade (11/9) he is your only X-Factor, so get him the ball early to switch First One Free on.',
       conf: 'ea',
     },
     {

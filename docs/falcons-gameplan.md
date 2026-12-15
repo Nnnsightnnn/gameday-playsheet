@@ -15,7 +15,8 @@ rules underneath a handful of calls, and the roster moved under the plan's notes
 there at 95 OVR. Nothing on offense moves. Three things on defense do:
 
 1. **Your user is Sydney Brown, deep.** Watts plays the other safety on the CPU. The ratings
-   behind that are under Defense, in the user safety section.
+   behind that are under Defense, in the user safety section. EA lists Brown as an SS, so move
+   him to FS on the depth chart.
 2. **Bowman takes the slot on zone calls too**, not just man, because Watts is needed at safety.
 3. **COVER 1 STING boxes Brown now**, so the untarget warning under vs Blitz names him.
 

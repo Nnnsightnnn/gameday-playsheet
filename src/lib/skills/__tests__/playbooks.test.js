@@ -59,7 +59,9 @@ describe('safety-user week', () => {
     expect(plan.playbookId).toBe('usr.safety');
     const allText = plan.sessions.flatMap((s) => s.blocks.map((b) => b.text)).join(' ');
     expect(allText).toContain('DEEP MIDDLE 30');
-    expect(allText).toContain('Bates');
+    // The user safety since the Bates trade to JAX (11/9).
+    expect(allText).toContain('Brown');
+    expect(allText).not.toContain('Bates');
     expect(allText).not.toContain('Warm-up reps.');
   });
 

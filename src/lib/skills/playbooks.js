@@ -8,7 +8,8 @@
 // no playbook still gets the generic week, unchanged.
 //
 // usr.safety is built on Kenny's actual Madden 27 build (Falcons, 2-4-5 Over
-// Wide, Bates 94 FS as the deep user) and is SOLO — no second controller.
+// Wide, Sydney Brown at FS as the deep user since
+// the Bates trade to JAX on 11/9) and is SOLO — no second controller.
 // Every drill is scriptable in Practice against an offense you call yourself.
 
 export const SKILL_PLAYBOOKS = {
@@ -31,7 +32,7 @@ export const SKILL_PLAYBOOKS = {
       },
       {
         label: 'Your user',
-        text: 'Bates (FS), switched to before every snap. If Bates is not the deep man on the call you picked, the call is wrong for this drill. Never user him from the box outside of short yardage.',
+        text: 'Brown (FS), switched to before every snap. If Brown is not the deep man on the call you picked, the call is wrong for this drill. Never user him from the box outside of short yardage.',
       },
       {
         label: 'The 5-shot menu',
@@ -52,7 +53,7 @@ export const SKILL_PLAYBOOKS = {
     ],
 
     cues: [
-      'Landmark: deep middle, inside the hashes, 20+ yards off. That is not taste — Bates\' Deep In Zone KO only fires 20+ yards from the LoS inside the hashes, and Lurker charges you for zone depth. His abilities are telling you where to stand.',
+      'Landmark: deep middle, inside the hashes, 20+ yards off. It used to be Bates\' Deep In Zone KO trigger; he was traded, and Brown has no ability. It stays because the job does: on Cover 3 Sky you are the only deep defender, and a catch behind you is a touchdown. Your DEEP MIDDLE 30 counts confirm it or move it.',
       'React only. Do not move until the ball leaves the hand. Every deep completion you have ever given up started with forward momentum before the throw.',
       'Shuffle pre-throw, sprint post-throw. R2/RT is a ball-in-air button, not a coverage button.',
       'Eyes on the QB\'s shoulders, not the routes. The throw animation is the only honest tell in this game.',
@@ -63,7 +64,7 @@ export const SKILL_PLAYBOOKS = {
       'Find their fastest receiver pre-snap and know where he lined up. In the slot, the seam, slot fade, deep over and post are all live and all of them come at you. That one read tells you which half of the field to cheat.',
       'Run read: linemen firing forward is run, linemen retreating is pass, a pulling guard means counter, power or sweep. Read the near guard and tackle, never the back. And when it is run, take an outside-in angle so you force the ball back into pursuit instead of flying past it.',
       'Play-action: delay the downhill trigger one full beat — count one-one-thousand through the mesh. If the QB still has the ball after the fake, forget the run and find the deepest route entering your area. Every PA touchdown you have given up was a trigger you could not take back.',
-      'The internet will tell you to user a safety from 10-15 yards, and one popular guide says set safety depth to 9. Ignore both. Your build is Bates with a Deep In Zone KO that only fires 20+ yards from the LoS inside the hashes. The ability tells you where to stand, and it disagrees with the advice.',
+      'The internet will tell you to user a safety from 10-15 yards, and one popular guide says set safety depth to 9. Ignore both. For the deep-middle job, 10-15 is a robber depth, and Cover 1 Robber already uses it. Nine leaves the last man an eleven-yard bail against a go ball.',
       'Baiting is next week, not this week. Once react-only is automatic you hover the window you need to kill, drift toward the secondary threat to sell it open, then break on the throw. Do it before the discipline is automatic and you have only invented a new way to get beat deep.',
     ],
 
@@ -82,11 +83,11 @@ export const SKILL_PLAYBOOKS = {
           },
           {
             min: 30,
-            text: 'DEEP MIDDLE 30 — 30 scripted reps, Cover 3 Sky, Bates usered, react-only rule. Rotate the 5-shot menu. Count three things: completions behind you, PBU+INT, and reps where you moved before the throw.',
+            text: 'DEEP MIDDLE 30 — 30 scripted reps, Cover 3 Sky, Brown usered, react-only rule. Rotate the 5-shot menu. Count three things: completions behind you, PBU+INT, and reps where you moved before the throw.',
           },
           {
             min: 20,
-            text: 'One CPU game (All-Madden). Score is irrelevant. Cover 3 Sky on every passing down, Bates usered every snap, grade only that. Write the three numbers again.',
+            text: 'One CPU game (All-Madden). Score is irrelevant. Cover 3 Sky on every passing down, Brown usered every snap, grade only that. Write the three numbers again.',
           },
         ],
       },
@@ -133,7 +134,7 @@ export const SKILL_PLAYBOOKS = {
           },
           {
             min: 45,
-            text: 'Online H2H. Restrict yourself to COVER 3 SKY / COVER 4 QUARTERS / COVER 1 ROBBER, Bates usered every passing down. Tally hit/miss out loud as you play.',
+            text: 'Online H2H. Restrict yourself to COVER 3 SKY / COVER 4 QUARTERS / COVER 1 ROBBER, Brown usered every passing down. Tally hit/miss out loud as you play.',
           },
           {
             min: 5,
@@ -149,7 +150,7 @@ export const SKILL_PLAYBOOKS = {
           { min: 10, text: 'Warm-up: 10 react-only reps, Cover 3 Sky.' },
           {
             min: 35,
-            text: 'REPAIR MENU — run only what is on your list. Beat deep → DEEP MIDDLE 30 with a hard 20-yard floor: you may not come inside 20 until the ball is out. Chased a shallow → 20 bait-menu reps, MESH and DRIVE only, under-12-yards rule enforced. Tempo → the 2-second pre-snap: switch to Bates, take depth, nothing else, 20 reps snapping fast on purpose. Play-action → hands off the stick through the mesh, count one-one-thousand before you move, 15 PA reps. Motion → let it go, re-anchor to the hash and not the receiver, 15 reps vs jet/orbit. Sprinting early → 20 reps with your thumb physically off R2. Gashed on the ground → 15 reps vs INSIDE ZONE, COUNTER and STRETCH reading the near guard, outside-in angle, and still nothing behind you.',
+            text: 'REPAIR MENU — run only what is on your list. Beat deep → DEEP MIDDLE 30 with a hard 20-yard floor: you may not come inside 20 until the ball is out. Chased a shallow → 20 bait-menu reps, MESH and DRIVE only, under-12-yards rule enforced. Tempo → the 2-second pre-snap: switch to Brown, take depth, nothing else, 20 reps snapping fast on purpose. Play-action → hands off the stick through the mesh, count one-one-thousand before you move, 15 PA reps. Motion → let it go, re-anchor to the hash and not the receiver, 15 reps vs jet/orbit. Sprinting early → 20 reps with your thumb physically off R2. Gashed on the ground → 15 reps vs INSIDE ZONE, COUNTER and STRETCH reading the near guard, outside-in angle, and still nothing behind you.',
           },
           {
             min: 15,
@@ -180,7 +181,7 @@ export const SKILL_PLAYBOOKS = {
         blocks: [
           {
             min: 15,
-            text: 'Re-run DEEP MIDDLE 30 exactly as session 1: Cover 3 Sky, Bates, same 5-shot menu, 30 reps. Same conditions or the comparison is worthless.',
+            text: 'Re-run DEEP MIDDLE 30 exactly as session 1: Cover 3 Sky, Brown, same 5-shot menu, 30 reps. Same conditions or the comparison is worthless.',
           },
           {
             min: 15,

@@ -30,9 +30,12 @@
 //                                                     vs A-gap hover
 //
 // Personnel assumptions come from src/data/personnel-falcons.js and the
-// Falcons plan header: Bates (FS, user him deep), Watts (SS, zone not man),
+// Falcons plan header: Sydney Brown (FS, user him deep; set him at FS on the
+// depth chart, EA lists him SS), Watts (SS, CPU, zone not man),
 // Deablo (MIKE, coverage backer), Harris (WILL, PUR 84, the free runner),
-// Bowman to the slot on man calls (Clark Phillips III was traded to CHI 8/30).
+// Bowman to the slot (Clark Phillips III was traded to CHI 8/30).
+// 12/15: Jessie Bates III was traded to JAX (11/9); every Falcons package
+// now users Brown where it used Brown. Same jobs, no call changed.
 //
 // TU Oct 21 (v1.008) check, 2026-10-27: no package needs a new call.
 //   - "Defenders 'Untargeted' by the User will now be completely ignored."
@@ -87,10 +90,10 @@ export const FALCONS_PACKAGES = [
       { playId: 'falcons-def-nickel-2--4-dbl-mug-cover-3-seam', name: 'COVER 3 SEAM', type: 'pass', role: 'Checkout vs four vertical stems. Same look, seam defenders carry.' },
     ],
     counters: ['m27-o-quickhot'],
-    user: 'FS Bates. Start at eight yards, bail to the deep middle at the snap. You are the insurance on the seam, and Deep In Zone KO only fires deep inside the hashes.',
+    user: 'FS Brown. Start at eight yards, bail to the deep middle at the snap. You are the insurance on the seam, and his ACC 95 is what makes the late bail on time.',
     userObjectives: [
-      { id: 'bail-safety', phase: 'pre', player: 'FS', note: 'Jessie Bates III walks down to eight with Watts so the shell reads zero. Hold it through any check or motion.' },
-      { id: 'mof-deep-user', phase: 'snap', player: 'FS', note: 'Bates turns and bails to the deep middle at the snap. Carry the seam; the hot throw underneath belongs to Deablo.' },
+      { id: 'bail-safety', phase: 'pre', player: 'FS', note: 'Sydney Brown walks down to eight with Watts so the shell reads zero. Hold it through any check or motion.' },
+      { id: 'mof-deep-user', phase: 'snap', player: 'FS', note: 'Brown turns and bails to the deep middle at the snap. Carry the seam; the hot throw underneath belongs to Deablo.' },
     ],
     look: {
       shell: 0,
@@ -109,7 +112,7 @@ export const FALCONS_PACKAGES = [
       { adj: 'coverage-shell', value: 'Cover 0', why: 'Programs the zero picture into the macro itself: both safeties down before the snap, Cover 3 Sky after it. Confirm Dbl Mug offers the Cover 0 shell for this call in practice.', conf: 'read' },
       { adj: 'cov-align', value: 'Press', why: 'Sells man zero. Cover 3 corners press and bail into their thirds.', conf: 'm27' },
       { adj: 'cov-leverage', value: 'Inside', why: 'The zero answer is a slant, stick or drag. Inside leverage makes the corner part of the trap, and TU Sep 16 punishes press with no shade.', conf: 'm27' },
-      { adj: 'safety-depth', value: '5', why: 'Both safeties walked down to five yards so the shell reads zero. Bates rotates to the middle third at the snap.', conf: 'read' },
+      { adj: 'safety-depth', value: '5', why: 'Both safeties walked down to five yards so the shell reads zero. Brown rotates to the middle third at the snap.', conf: 'read' },
       { adj: 'dl-align', value: 'Pinch', why: 'Matches the Loop Man 0 front exactly, so the pre-snap picture is identical to MID BLITZ 0.', conf: 'm27' },
       { adj: 'ind-blitz', target: 'WILL', value: 'Blitz', why: 'Harris (PUR 84) is the mug who actually comes. Four rush: both tackles, the right edge, Harris.', conf: 'm27' },
       { adj: 'ind-zone', target: 'MIKE', value: 'Hook Curl', why: 'Deablo (TAK 87) bails from the mug straight into the window the pre-decided hot throw is aimed at.', conf: 'read' },
@@ -151,9 +154,9 @@ export const FALCONS_PACKAGES = [
       { playId: 'falcons-def-2--4--5-over-wide-tampa-2', name: 'TAMPA 2', type: 'pass', role: 'Same picture, Deablo runs the pipe. The fourth answer they cannot rule out.' },
     ],
     counters: ['m27-o-clamp', 'm27-o-flood'],
-    user: 'FS Bates. Middle third after the rotation. Read the seam out of the stack first, then the dig.',
+    user: 'FS Brown. Middle third after the rotation. Read the seam out of the stack first, then the dig.',
     userObjectives: [
-      { id: 'mof-deep-user', phase: 'snap', player: 'FS', note: 'Jessie Bates III closes the middle third after the roll. Seam out of the stack first, then drive on the dig.' },
+      { id: 'mof-deep-user', phase: 'snap', player: 'FS', note: 'Sydney Brown closes the middle third after the roll. Seam out of the stack first, then drive on the dig.' },
     ],
     look: {
       shell: 2,
@@ -165,7 +168,7 @@ export const FALCONS_PACKAGES = [
       shell: 1,
       rush: 4,
       deep: 3,
-      coverage: 'Cover 3 Cloud rolled to pass strength: the stack-side corner squats the flat, the safety over him takes the deep third, Bates closes the middle.',
+      coverage: 'Cover 3 Cloud rolled to pass strength: the stack-side corner squats the flat, the safety over him takes the deep third, Brown closes the middle.',
     },
     lab: { shown: 'c2', played: 'c3cloud', formation: 'stack', concept: 'flood' },
     adjustments: [
@@ -177,7 +180,7 @@ export const FALCONS_PACKAGES = [
       { adj: 'smart-zone', value: 'Balanced', why: 'The cloud corner has to sit, not jump. Aggressive underneath gets the sail thrown over his head.', conf: 'read' },
     ],
     beats: [
-      'Flood Seam and Motion Shuffle Smash: the flat is squatted, the sail meets a deep third, the seam meets Bates.',
+      'Flood Seam and Motion Shuffle Smash: the flat is squatted, the sail meets a deep third, the seam meets Brown.',
       'Any throw decided by a two-high pre-snap read. The QB throws to where the middle was open.',
     ],
     losesTo: [
@@ -210,9 +213,9 @@ export const FALCONS_PACKAGES = [
       { playId: 'falcons-def-3--3--5-penny-cover-3-match', name: 'COVER 3 MATCH', type: 'pass', role: 'Checkout vs 3x1 with the back to the trips side.' },
     ],
     counters: ['m27-o-return', 'm27-o-vertical'],
-    user: 'FS Bates. Field quarter. Stay on top of #1 vertical; the palms corner takes the out-breaker, you take what goes deep.',
+    user: 'FS Brown. Field quarter. Stay on top of #1 vertical; the palms corner takes the out-breaker, you take what goes deep.',
     userObjectives: [
-      { id: 'mof-deep-user', phase: 'snap', player: 'FS', note: 'Jessie Bates III plays the field quarter from the pinched look. Stay on top of #1 vertical; the palms corner owns the out-breaker.' },
+      { id: 'mof-deep-user', phase: 'snap', player: 'FS', note: 'Sydney Brown plays the field quarter from the pinched look. Stay on top of #1 vertical; the palms corner owns the out-breaker.' },
     ],
     look: {
       shell: 1,
@@ -365,7 +368,7 @@ export const FALCONS_PACKAGES = [
   // src/data/packages-falcons.js.
   //
   // House rules honoured: Watts (SS, MCV 72) plays zone, never man
-  // (src/data/gameplans-falcons.js); Kenny users FS Bates deep; Harris is the
+  // (src/data/gameplans-falcons.js); Kenny users FS Brown deep; Harris is the
   // programmed CPU spy. Clark Phillips III was traded (personnel-falcons.js),
   // so no man job is handed to him.
   //
@@ -405,7 +408,7 @@ export const FALCONS_PACKAGES = [
   // Dependencies (read, each falsified by a practice rep):
   //   1. The Coverage Shell picker offers Cover 2 Man over Cover 1 Robber (rep 1).
   //   2. The art puts the robber on the offense-right safety. Whether that is
-  //      Watts or Bates depends on alignment and strength, which the art cannot
+  //      Watts or Brown depends on alignment and strength, which the art cannot
   //      show, and the midpoint step may move it (rep 1).
   //   3. The spy step takes Harris off his man, most likely the back, which
   //      leaves the back free on a pass (rep 1 shows who; rep 3 punishes it).
@@ -450,7 +453,7 @@ export const FALCONS_PACKAGES = [
     counters: [
       'm27-o-qbrun',
     ],
-    user: 'FS Bates. Deep middle over the top of everything. Stand level with Watts at twelve so the shell reads two-high, then bail to the middle at the snap. You are the only deep defender once Watts drops into the hole; on a QB run, come down only after he crosses the line.',
+    user: 'FS Brown. Deep middle over the top of everything. Stand level with Watts at twelve so the shell reads two-high, then bail to the middle at the snap. You are the only deep defender once Watts drops into the hole; on a QB run, come down only after he crosses the line.',
     look: {
       shell: 2,
       rush: 4,
@@ -480,7 +483,7 @@ export const FALCONS_PACKAGES = [
       {
         adj: 'safety-midpoint',
         value: 'Strong',
-        why: 'Slides the pair toward the wing, so Bates starts nearer the deep middle (a shorter, later rotation) and Watts starts nearer the hole over the wing side. Whether it also keeps Watts as the robber is rep 1.',
+        why: 'Slides the pair toward the wing, so Brown starts nearer the deep middle (a shorter, later rotation) and Watts starts nearer the hole over the wing side. Whether it also keeps Watts as the robber is rep 1.',
         conf: 'read',
       },
       {
@@ -492,7 +495,7 @@ export const FALCONS_PACKAGES = [
       {
         adj: 'cov-leverage',
         value: 'Over the Top',
-        why: 'After the rotation only Bates is deep, so the off man corners stay on top of the go ball. That matters more since TU Sep 16 extended the lead on vertical throws.',
+        why: 'After the rotation only Brown is deep, so the off man corners stay on top of the go ball. That matters more since TU Sep 16 extended the lead on vertical throws.',
         conf: 'ea',
       },
       {
@@ -529,7 +532,7 @@ export const FALCONS_PACKAGES = [
     ],
     losesTo: [
       'The competent answer after one stuffed QB Zone: throw to the back Harris left, a flat or slide route such as JET SPRINT HB SLIDE from Gun Wing Slot Offset. madden.tools names the flat and a leaking back as this call\'s weakness. Move two is TAMPA 2 from the same picture.',
-      'FOUR VERTICALS from the same set: after the rotation, Bates is alone against two seams. The disguise costs a deep defender.',
+      'FOUR VERTICALS from the same set: after the rotation, Brown is alone against two seams. The disguise costs a deep defender.',
       'TAMPA 2 against QB Zone: move two has a light box. Call it only after they have turned to the pass, and go back to COVER 1 ROBBER the snap they go back to the run.',
     ],
     checkout: {
@@ -567,19 +570,19 @@ export const FALCONS_PACKAGES = [
         id: 'mof-deep-user',
         phase: 'snap',
         player: 'FS',
-        note: 'Jessie Bates III: from twelve yards, get to the deep middle and stay over the deepest inside route. You are the only deep defender once Watts drops into the robber hole.',
+        note: 'Sydney Brown: from twelve yards, get to the deep middle and stay over the deepest inside route. You are the only deep defender once Watts drops into the robber hole.',
       },
       {
         id: 'bail-safety',
         phase: 'post',
         player: 'FS',
-        note: 'Jessie Bates III: the shell showed two-high and you bailed to one-high. Drive on the post or seam once they declare; on a QB keep, come down only after he crosses the line, behind Watts and Harris.',
+        note: 'Sydney Brown: the shell showed two-high and you bailed to one-high. Drive on the post or seam once they declare; on a QB keep, come down only after he crosses the line, behind Watts and Harris.',
       },
     ],
     practice: [
       {
         setup: '',
-        verify: 'Offense runs QB ZONE from Gun Wing Slot Offset (Cardinals book); expect Bates and Watts level at 12 before the snap (shell and depth held), Harris to show the spy assignment, and Watts to drop into the robber hole and fill the B gap unblocked for a tackle inside 3 yards. If Bates takes the robber drop instead, the midpoint step flipped them.',
+        verify: 'Offense runs QB ZONE from Gun Wing Slot Offset (Cardinals book); expect Brown and Watts level at 12 before the snap (shell and depth held), Harris to show the spy assignment, and Watts to drop into the robber hole and fill the B gap unblocked for a tackle inside 3 yards. If Brown takes the robber drop instead, the midpoint step flipped them.',
       },
       {
         setup: '',
@@ -674,7 +677,7 @@ export const FALCONS_PACKAGES = [
     counters: [
       'm27-o-return',
     ],
-    user: 'FS Bates. Kenny users Jessie Bates III in the deep middle third. Pre-snap: sit level with Watts, square and still at safety depth, with no creep, so the QB sees honest quarters. At the snap: open to the middle third and stay over the post. On Cheat Flat X Post, the X post is yours. Watts is the CPU Sky safety coming down to the right curl-flat, per the civil.gg art. Leave the return to him and the rush. Once the ball is out, drive on anything thrown inside the hashes over Deablo.',
+    user: 'FS Brown. Kenny users Sydney Brown in the deep middle third. Pre-snap: sit level with Watts, square and still at safety depth, with no creep, so the QB sees honest quarters. At the snap: open to the middle third and stay over the post. On Cheat Flat X Post, the X post is yours. Watts is the CPU Sky safety coming down to the right curl-flat, per the civil.gg art. Leave the return to him and the rush. Once the ball is out, drive on anything thrown inside the hashes over Deablo.',
     look: {
       shell: 2,
       rush: 4,
@@ -685,7 +688,7 @@ export const FALCONS_PACKAGES = [
       shell: 1,
       rush: 6,
       deep: 3,
-      coverage: 'Cover 3 fire zone: six rush, five drop. The stock Cover 3 Sky rushes the front four: Dexter and Dorlus inside, Ebukam and Za\'Darius Smith off the edges. The madden.tools page calls it "a standard four man rush". The macro adds Bowman (SLOT, SPD 92) from over the slot and Harris (WILL, PUR 84) from linebacker depth. The protection has six blockers at most. If the back releases into the return pattern, one blitzer is unblocked by count. If he stays, it is six on six, and the back has to pick Bowman or Harris up in space. The return cannot be thrown until its second break, and the six are built to arrive before it (rep 2 times this). Behind the rush, the stock Sky rotation holds (civil.gg art). The offense-right safety comes down to the right curl-flat at ten, which is Watts per madden.tools ("rolls the strong safety down"; rep 1 confirms it). The left safety, Bates, takes the deep middle. Terrell and Hughes take the outside thirds, and Deablo stays in a hook under the in-cut. A return on the right is thrown late into Watts or not thrown at all. A return on Bowman\'s side, the left, comes back into the curl-flat he vacated, so it has to be beaten by the rush alone. That flat is the price, and COVER 3 CLOUD is the answer when they go there.',
+      coverage: 'Cover 3 fire zone: six rush, five drop. The stock Cover 3 Sky rushes the front four: Dexter and Dorlus inside, Ebukam and Za\'Darius Smith off the edges. The madden.tools page calls it "a standard four man rush". The macro adds Bowman (SLOT, SPD 92) from over the slot and Harris (WILL, PUR 84) from linebacker depth. The protection has six blockers at most. If the back releases into the return pattern, one blitzer is unblocked by count. If he stays, it is six on six, and the back has to pick Bowman or Harris up in space. The return cannot be thrown until its second break, and the six are built to arrive before it (rep 2 times this). Behind the rush, the stock Sky rotation holds (civil.gg art). The offense-right safety comes down to the right curl-flat at ten, which is Watts per madden.tools ("rolls the strong safety down"; rep 1 confirms it). The left safety, Brown, takes the deep middle. Terrell and Hughes take the outside thirds, and Deablo stays in a hook under the in-cut. A return on the right is thrown late into Watts or not thrown at all. A return on Bowman\'s side, the left, comes back into the curl-flat he vacated, so it has to be beaten by the rush alone. That flat is the price, and COVER 3 CLOUD is the answer when they go there.',
     },
     lab: { shown: 'c4', played: 'c3sky', formation: 'stack', concept: 'curlflat' },
     adjustments: [
@@ -763,13 +766,13 @@ export const FALCONS_PACKAGES = [
         id: 'mof-deep-user',
         phase: 'snap',
         player: 'FS',
-        note: 'Jessie Bates III: at the snap, open to the deep middle third and stay over the deepest inside route. The X post on Cheat Flat X Post is yours, so do not trigger on the return or the cheat flat.',
+        note: 'Sydney Brown: at the snap, open to the deep middle third and stay over the deepest inside route. The X post on Cheat Flat X Post is yours, so do not trigger on the return or the cheat flat.',
       },
       {
         id: 'bail-safety',
         phase: 'post',
         player: 'FS',
-        note: 'Jessie Bates III: hold your depth after the throw. Only six rushed and two dropped underneath, so you are the last man. Break on a dig or post behind Deablo, and let Watts, the CPU safety, own the right curl-flat.',
+        note: 'Sydney Brown: hold your depth after the throw. Only six rushed and two dropped underneath, so you are the last man. Break on a dig or post behind Deablo, and let Watts, the CPU safety, own the right curl-flat.',
       },
     ],
     sequence: [
@@ -787,7 +790,7 @@ export const FALCONS_PACKAGES = [
     practice: [
       {
         setup: '',
-        verify: 'Rep 1, the count check. Practice mode, SHOT CLOCK against Y OHIO RETURN from Gun Doubles Clamp Stack (Cardinals book). Pause before the snap and confirm the picture matches COVER 4 QUARTERS: two level safeties and Bowman off the ball. After the snap, count six rushers (Dexter, Dorlus, Ebukam, Za\'Darius Smith, Bowman, Harris) and five droppers (three deep, the Sky safety in the curl-flat, Deablo in the hook), and confirm the down safety on the right is Watts. The art fixes the side, and madden.tools says it is the strong safety. If the count is not six, or Bates comes down instead, the package is false as written. Then call COVER 3 CLOUD and COVER 4 PALMS plain, pause each before the snap, and confirm the same two-level-safety picture with Bowman off the ball. The civil.gg art already shows it; this rep confirms the macro\'s Cover 4 shell step does not change it.',
+        verify: 'Rep 1, the count check. Practice mode, SHOT CLOCK against Y OHIO RETURN from Gun Doubles Clamp Stack (Cardinals book). Pause before the snap and confirm the picture matches COVER 4 QUARTERS: two level safeties and Bowman off the ball. After the snap, count six rushers (Dexter, Dorlus, Ebukam, Za\'Darius Smith, Bowman, Harris) and five droppers (three deep, the Sky safety in the curl-flat, Deablo in the hook), and confirm the down safety on the right is Watts. The art fixes the side, and madden.tools says it is the strong safety. If the count is not six, or Brown comes down instead, the package is false as written. Then call COVER 3 CLOUD and COVER 4 PALMS plain, pause each before the snap, and confirm the same two-level-safety picture with Bowman off the ball. The civil.gg art already shows it; this rep confirms the macro\'s Cover 4 shell step does not change it.',
       },
       {
         setup: '',
@@ -804,7 +807,7 @@ export const FALCONS_PACKAGES = [
 
   // ZERO LID — Falcons defensive package vs the post-TU Sep 16 shot game.
   // Shows Cover 0 press (both safeties walked down, both backers on the line),
-  // plays Cover 2 Man: five trail defenders underneath, Bates and Watts bailing
+  // plays Cover 2 Man: five trail defenders underneath, Brown and Watts bailing
   // to halves. The offense's pre-coded answer to a zero press look is the go
   // ball and the post with nobody deep; at the snap every vertical has a man
   // underneath it and a safety on top of it.
@@ -867,19 +870,19 @@ export const FALCONS_PACKAGES = [
       'm27-o-vertical',
       'm27-o-flood',
     ],
-    user: 'FS Bates. Sit at nine yards next to Watts so the picture reads zero; do not creep further or the bail is late. At the snap open to the field half at 18 over the hash. Key #2: if he goes vertical inside, you own the post; if #1 goes, stay on top of the go and let Terrell trail it. Never trigger on anything under 12 yards: Bowman and the backers trail it.',
+    user: 'FS Brown. Sit at nine yards next to Watts so the picture reads zero; do not creep further or the bail is late. At the snap open to the field half at 18 over the hash. Key #2: if he goes vertical inside, you own the post; if #1 goes, stay on top of the go and let Terrell trail it. Never trigger on anything under 12 yards: Bowman and the backers trail it.',
     userObjectives: [
       {
         id: 'bail-safety',
         phase: 'pre',
         player: 'FS',
-        note: 'Bates walks down to nine beside Watts to sell Cover 0. Hold there through the QB\'s check; if he hot-routes a fade or a post, that is the answer the lid was built for, so do not move. Bail on the snap every time.',
+        note: 'Brown walks down to nine beside Watts to sell Cover 0. Hold there through the QB\'s check; if he hot-routes a fade or a post, that is the answer the lid was built for, so do not move. Bail on the snap every time.',
       },
       {
         id: 'mof-deep-user',
         phase: 'post',
         player: 'FS',
-        note: 'Bates in his half at 18: the post from #1 or #2 runs at your inside shoulder, the go runs to your outside. Drive only once the stem declares; the longer TU Sep 16 lead drops the ball in your landmark, over Terrell or Bowman trailing underneath.',
+        note: 'Brown in his half at 18: the post from #1 or #2 runs at your inside shoulder, the go runs to your outside. Drive only once the stem declares; the longer TU Sep 16 lead drops the ball in your landmark, over Terrell or Bowman trailing underneath.',
       },
     ],
     look: {
@@ -892,7 +895,7 @@ export const FALCONS_PACKAGES = [
       shell: 2,
       rush: 4,
       deep: 2,
-      coverage: 'Cover 2 Man (assignments confirmed in the civil.gg M27 art: both safeties deep halves, five under in man, four rush). Four linemen rush; Deablo and Harris peel off the fake blitz to man the back and the #3; Terrell, Hughes and Bowman trail their men from underneath; Bates and Watts bail from nine (stock alignment is about twelve) to deep halves. The pre-coded go and post now run into a bracket: a trail defender on the hip taking the low shoulder, a half safety on top taking the high one, and the extended lead carries the ball past the trailer and into the safety.',
+      coverage: 'Cover 2 Man (assignments confirmed in the civil.gg M27 art: both safeties deep halves, five under in man, four rush). Four linemen rush; Deablo and Harris peel off the fake blitz to man the back and the #3; Terrell, Hughes and Bowman trail their men from underneath; Brown and Watts bail from nine (stock alignment is about twelve) to deep halves. The pre-coded go and post now run into a bracket: a trail defender on the hip taking the low shoulder, a half safety on top taking the high one, and the extended lead carries the ball past the trailer and into the safety.',
     },
     sequence: [
       {
@@ -932,7 +935,7 @@ export const FALCONS_PACKAGES = [
       {
         adj: 'safety-depth',
         value: '9',
-        why: 'Nine yards reads as zero or a pressure look to the QB but leaves Bates and Watts a nine-yard bail to their half landmark, which beats a go ball that needs roughly 40 yards of air. Five would sell harder and arrive late. Stock Cover 2 Man starts them at about twelve and stock DBL SAFETY BLITZ at 6-7 (civil.gg art), so nine sits between the two real pictures; whether the macro depth holds on each call is still the practice check.',
+        why: 'Nine yards reads as zero or a pressure look to the QB but leaves Brown and Watts a nine-yard bail to their half landmark, which beats a go ball that needs roughly 40 yards of air. Five would sell harder and arrive late. Stock Cover 2 Man starts them at about twelve and stock DBL SAFETY BLITZ at 6-7 (civil.gg art), so nine sits between the two real pictures; whether the macro depth holds on each call is still the practice check.',
         conf: 'read',
       },
       {
@@ -975,7 +978,7 @@ export const FALCONS_PACKAGES = [
     losesTo: [
       'Rubs and mesh from a tight stack or bunch. Man under gets picked; Point Triangle only fixes the bunch. Next snap: COVER 3 MATCH under the same shell.',
       'The QB scramble. Five trail defenders have their backs to him and four rush with no contain or spy; a mobile QB walks for eight.',
-      'A #2 seam or post from 3x1 that splits the halves if Bates is late out of the walk-down. That is the user\'s rep, not the CPU\'s.',
+      'A #2 seam or post from 3x1 that splits the halves if Brown is late out of the walk-down. That is the user\'s rep, not the CPU\'s.',
       'Inside zone and duo once the safeties bail. The picture shows eight in the box and the snap leaves six. Next snap: DBL SAFETY BLITZ, where they stay.',
     ],
     checkout: {
@@ -995,12 +998,12 @@ export const FALCONS_PACKAGES = [
     call: 'The macro sits at the line over any Nickel 2-4 Wide call, so the Cover 0 walk-down is one picture with five endings, picked from what their formation tells you. Shot down: ZERO LID. They answer with bunch, stack or mesh: COVER 3 MATCH under the same shell. They answer with inside zone or a heavy 11/12 set: DBL SAFETY BLITZ (or SILVER SHOOT PINCH on second and short). They scramble: COVER 1 ROBBER PRESS with a hand spy. Base down: second and 7 or longer and third and 6 to 12 against 2x2 or 3x1 open sets, after they have seen DBL SAFETY BLITZ once. The snap after any completed go ball or post is the best time: they will reach for it again.',
     practice: [
       {
-        setup: 'Practice mode, offense set to Gun Doubles four verticals (or Go/Post hot routes on #1 and #2). Load ZERO LID, user Bates.',
+        setup: 'Practice mode, offense set to Gun Doubles four verticals (or Go/Post hot routes on #1 and #2). Load ZERO LID, user Brown.',
         verify: 'Pre-snap: both safeties sit at nine and both backers show on the line (the Cover 0 shell is stored and respected). Post-snap: corners trail from the low hip, not over the top, and no press corner loses the release because of the Underneath shade. Pass: Shell reads zero pre-snap on three of three snaps and every go ball has a safety over it within 30 yards.',
       },
       {
         setup: 'Same call, offense on a single post from the slot with the outside receiver on a go. Throw the post on time with a normal lead, then with a bullet.',
-        verify: 'The post runs at Bates\'s inside shoulder with Bowman trailing underneath, and the extended lead lands the ball on the safety, not behind him. Pass: Bates reaches the post window before the ball on the lob and the touch pass; the bullet is at worst contested.',
+        verify: 'The post runs at Brown\'s inside shoulder with Bowman trailing underneath, and the extended lead lands the ball on the safety, not behind him. Pass: Brown reaches the post window before the ball on the lob and the touch pass; the bullet is at worst contested.',
       },
       {
         setup: 'Keep ZERO LID applied at the line, then call COVER 3 MATCH vs Gun Bunch mesh, and DBL SAFETY BLITZ vs Gun Doubles inside zone.',

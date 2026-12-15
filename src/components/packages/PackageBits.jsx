@@ -162,7 +162,7 @@ export function UserObjectivesEditor({ side, rows, onChange }) {
                 </select>
               </label>
               <label className="pkg-field pkg-uobj__note"><span>Note</span>
-                <input value={r.note || ''} placeholder="Bates. Stay over the dig." onChange={(e) => update(i, { note: e.target.value })} />
+                <input value={r.note || ''} placeholder="Brown. Stay over the dig." onChange={(e) => update(i, { note: e.target.value })} />
               </label>
               <button type="button" className="pkg-btn pkg-btn--small pkg-uobj__rm" aria-label="Remove objective" onClick={() => remove(i)}>
                 Remove

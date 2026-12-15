@@ -21,7 +21,7 @@ Read first, every run:
 - `src/data/packages-<team>.js` (the current arsenal; Falcons today)
 - `src/data/personnel-<team>.js` (real player names and doctrine)
 - `src/data/gameplans-<team>.js` header (house rules, e.g. Falcons: user FS
-  Bates deep in every defensive package; other jobs are programmed)
+  Sydney Brown deep in every defensive package, since the Bates trade to JAX 11/9; other jobs are programmed)
 
 Repo on Kenny's Mac: `/Users/kenny/gameday-playsheet` (`$HOME/mnt/gameday-playsheet`
 in `device_bash`). `npm test`, `npm run lint`, `npm run build` need the Mac's

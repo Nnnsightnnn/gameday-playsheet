@@ -116,7 +116,8 @@ Work these questions, in order, before writing:
 Falcons doctrine to respect unless the facts argue otherwise: run-first
 wide zone and play-action off Bijan, Tua is a rhythm thrower (0 to 18 yards
 on timing, not a full-field reader), nickel base on defense with a five-man
-odd front as a package, Bates is user-deep, not a box safety.
+odd front as a package, Sydney Brown is user-deep, not a box safety (Bates
+was traded to JAX 11/9).
 
 ## Step 4: write the report
 

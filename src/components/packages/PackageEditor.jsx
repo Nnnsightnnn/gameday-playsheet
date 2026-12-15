@@ -217,7 +217,7 @@ export default function PackageEditor({ initial, playbooks, catalog, onSave, onC
           <input
             value={pkg.user || ''}
             onChange={(e) => set({ user: e.target.value })}
-            placeholder={isDef ? 'FS Bates. Bail to the deep middle at the snap.' : 'User the slot on the dig; high-point anything thrown late.'}
+            placeholder={isDef ? 'FS Brown. Bail to the deep middle at the snap.' : 'User the slot on the dig; high-point anything thrown late.'}
           />
         </label>
 
