@@ -1,6 +1,6 @@
 # Falcons Game Plan — Madden 27
 
-**Patch check 2026-12-08** · patch state: TU Nov 18, the only title update since TU v1.008 (Oct 21) · last full refresh 2026-10-27
+**Roster check 2026-12-15** (Bates trade) · **Patch check 2026-12-08** · patch state: TU Nov 18, the only title update since TU v1.008 (Oct 21) · last full refresh 2026-10-27
 Load in-app: Tweaks panel → Game plans → Falcons · Madden 27 → Load.
 
 This is a patch diff, not a rebuild. The drive scripts, counters, 2-4-5 Over Wide base and
@@ -8,6 +8,18 @@ the ritual are unchanged, because you have reps in them. Three title updates tou
 rules underneath a handful of calls, and the roster moved under the plan's notes.
 
 ---
+
+## What changed on 12/15
+
+**Jessie Bates was traded to Jacksonville on Nov 9.** EA's Week 14 roster (Dec 10) has him
+there at 95 OVR. Nothing on offense moves. Three things on defense do:
+
+1. **Your user is Sydney Brown, deep.** Watts plays the other safety on the CPU. The ratings
+   behind that are under Defense, in the user safety section.
+2. **Bowman takes the slot on zone calls too**, not just man, because Watts is needed at safety.
+3. **COVER 1 STING boxes Brown now**, so the untarget warning under vs Blitz names him.
+
+The sheet in the app carries the same changes in its play notes.
 
 ## What changed on 12/8
 
@@ -135,7 +147,9 @@ your base by choice, not because the community backs it.
 > **10/27 roster note.** This section is the 8/19 picture. Phillips (traded), Andersen
 > (released), Walker (IR) and Pearce (suspended) are gone. Man slot is now **Bowman**; the
 > edge pair is **Ebukam + Za'Darius Smith**; **Gervon Dexter** is the nose. The personnel
-> sheet in the app has the current depth chart.
+> sheet in the app has the current depth chart. **12/15:** Bates was traded to Jacksonville
+> (11/9). Sydney Brown is your user safety, Watts plays safety on the CPU, and Bowman takes the
+> slot on zone calls too. See the user safety section under Defense.
 
 Four depth-chart changes, all from EA's launch ratings.
 
@@ -293,7 +307,7 @@ Same trap as before: macros map to **depth-chart position, not field position**,
 break when the formation flips. Only macro players who don't move (TE, HB, WR3), or build
 explicit left and right versions.
 
-On defense it cuts the other way. If an opponent untargets your user Bates on COVER 1 STING,
+On defense it cuts the other way. If an opponent untargets your user Brown on COVER 1 STING,
 the one call where he's in the box, a rush from him is now unblocked.
 
 ### vs Tempo
@@ -325,33 +339,53 @@ no-huddle and hurry-up instead of being wiped. Whatever single adjustment you se
 press) survives their next snap. Oct 21 also fixed a hurry-up audible that dodged the
 defensive package reset.
 
-### The Bates correction — read this one twice
+### The user safety after the trade: read this one twice
 
-You have been playing **Jessie Bates in the box**. The ratings say don't.
+**Jessie Bates is a Jaguar.** Atlanta traded him to Jacksonville on Nov 9, and EA's Week 14
+roster (Dec 10) lists him there at 95 OVR. The old version of this section said to user him
+deep because both of his Superstar abilities only fire deep. No Falcons defensive back has an
+ability now, so that reason is gone. The new rule: **user the safety the CPU would play worst,
+and leave the CPU the one whose ratings do the work.**
 
-- His archetype is **Zone - S**. **ZCV 93** against **MCV 85**.
-- His Superstar ability **Deep In Zone KO** only fires **20+ yards from the line of scrimmage,
-  inside the hash marks**. In the box, it is switched off.
-- His other Superstar, **Lurker**, pays out for lurking in zones — also depth-dependent.
-- **BSH 56 and STR 59** are his two worst numbers, and the box is exactly where they get found.
-  A guard climbing to the second level erases him.
+| Week 14 | SPD | ACC | JMP | CTH | ZCV | AWR | PRC | PUR | EA fit, Cover 3 / Cover 4 |
+|---|---|---|---|---|---|---|---|---|---|
+| **Sydney Brown** | 90 | 95 | 94 | 76 | 66 | 74 | 72 | 75 | Sub-Par / Sub-Par |
+| **Xavier Watts** | 86 | 88 | 84 | 76 | 78 | 80 | 77 | 80 | Good / Good |
+| DeMarcco Hellams | 87 | 92 | 76 | 71 | 65 | 69 | 67 | 75 | Poor / Poor |
 
-You are taking the best safety in the game, turning off both of his abilities, and putting him
-where his weaknesses live. **User him deep.** His PRC 95 and 90 speed mean he still closes on
-the quick game from depth — you are not giving that up, you are getting it *plus* the abilities.
+- **Watts is the coverage brain.** ZCV 78, AWR 80 and PRC 77 are the best left at safety, and
+  he is the only Falcons safety EA rates Good in Cover 3 and Cover 4. Those ratings decide where
+  a CPU defender goes and how fast he sees it, which are exactly the decisions you make
+  yourself when you hold the stick.
+- **Brown is the range.** SPD 90, ACC 95 and JMP 94 are the best in the room. His ZCV 66 is a
+  backup's number, and EA rates him Sub-Par in every Cover 2, 3 and 4 fit. Left to the CPU in a
+  deep half, he is the man the opponent goes after. Under your thumb, his range is what's left.
+- **So: user Brown deep, and Watts plays the other safety on the CPU.** On COVER 3 SKY that is
+  Brown in the deep middle and Watts in the curl-flat. On COVER 4 QUARTERS and TAMPA 2, Watts
+  takes the other deep spot, where his ZCV 78 works without you.
+- **Honest limit.** EA doesn't publish how much a usered defender's coverage ratings still count
+  on swats and picks. The pick doesn't depend on it, because the CPU safety's ratings count
+  either way. If DEEP MIDDLE 30 says otherwise (more completions behind Brown than behind Watts
+  over the same 30 reps), swap them.
+
+Deep, not the box, still holds. Brown's **BSH 58** is no answer to a guard climbing to the
+second level, and the box is where that gets found.
 
 **Box him only on short yardage** — that's what COVER 1 STING in the Short Yardage block is for.
+His **POW 85** is the one number that call wants.
 
 ### The big-nickel rule
 
-**Three safeties = zone calls.** Watts's **ZCV 81** is the best of any slot candidate on the
-roster. But his **MCV 72** is mid-pack, and the real disqualifier is **AGI 82 / COD 82** —
-seven to nine points below every corner. The slot is a two-way go with no sideline; a defender
-who can't flip his hips loses the option route regardless of his coverage rating.
+**12/15: Watts leaves the slot.** Watts used to be the zone slot. With Bates traded, Watts is
+needed at safety beside your user (above), so he can't be both. The old reason he was never the
+man slot still stands: **AGI 82 / COD 82**, seven to nine points below every corner. The slot is
+a two-way go with no sideline; a defender who can't flip his hips loses the option route
+regardless of his coverage rating.
 
-**So: zone → Watts in the slot. Man → Billy Bowman Jr. (MCV 71, AGI 89, SPD 92).** Phillips
-was traded on 8/30, and Bowman is the honest downgrade: his hips are the reason, not his man
-number. Watts stays on the field either way, just not matched up.
+**So: Billy Bowman Jr. takes the slot on zone and man calls.** On zone he gives up little:
+**ZCV 76** against Watts's 78, and EA rates him Good in Cover 3 and Cover 4, the same fits as
+Watts. On man he is the same honest downgrade as before (**MCV 71, AGI 89, COD 88, SPD 92**):
+his hips are the reason, not his man number.
 
 ### The hole — say it out loud
 
@@ -413,7 +447,7 @@ This is where the real edge is right now, because formation meta doesn't exist y
 
 1. **Personnel count first.** Backs and tight ends. 12 or heavier → get out of 2-4-5.
 2. **Shell read.** One high or two? That picks your counters row on offense.
-3. **Set your user.** Bates, deep. Not the box.
+3. **Set your user.** Brown, deep. Not the box.
 4. **One adjustment, not three.** Pinch the line, or roll the coverage, or press. Pick one.
 5. **Snap it.** A late perfect call loses to an on-time good one.
 

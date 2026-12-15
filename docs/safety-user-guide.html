@@ -199,7 +199,9 @@
   The app gives you the week: seven sessions, what to run, what to count. This page is the
   <em>why</em> behind it, plus the research audit that decided what got in and what did not.
   <strong>Built 2026-09-02</strong> from a Perplexity digest, filtered against your actual
-  Madden 27 build.</p>
+  Madden 27 build. <strong>Updated 2026-12-15</strong>: Bates was traded to Jacksonville on Nov 9.
+  Your user is now Sydney Brown (SPD 90, ACC 95, JMP 94, no abilities); the Falcons game plan
+  has the ratings behind that pick.</p>
 </header>
 
 <nav>
@@ -247,19 +249,21 @@ being precise about why rather than just asserting it.</p>
     <text x="592" y="135">20+ yd &#183; inside the hashes</text>
   </g>
   <text x="584" y="20" font-family="ui-monospace, SF Mono, Menlo, monospace" font-size="10"
-    letter-spacing="1" fill="#2f7d4f">KO THRESHOLD</text>
+    letter-spacing="1" fill="#2f7d4f">LAST-MAN DEPTH</text>
 </svg>
-<figcaption><strong>The dashed line is not a preference, it is a trigger.</strong>
-Jessie Bates' <em>Deep In Zone</em> knockout only fires when he is 20+ yards from the
-line of scrimmage and inside the hashes. Stand at 9 and you are playing with the ability
-switched off. The generic advice is written for a generic safety; you do not have one.</figcaption>
+<figcaption><strong>The dashed line used to be a trigger. Now it is a job.</strong>
+It was drawn for Jessie Bates, whose <em>Deep In Zone</em> knockout only fired 20+ yards off
+the line and inside the hashes. Bates was traded to Jacksonville, and Sydney Brown has no
+ability, so nothing switches on at 20 any more. The line stays because the job does: on Cover 3
+Sky you are the only deep defender, and anything caught behind you is a touchdown. That is
+football logic, not first-party text, so your DEEP MIDDLE 30 counts are what confirm it or move it.</figcaption>
 </figure>
 
 <div class="callout callout--red">
 <strong>Why the bad numbers exist.</strong> Madden 27 shipped 2026-08-13. There is no settled
 competitive consensus yet, and the depth figures circulating trace back to carryover content and
 AI-written aggregators rather than lab testing on this build. Treat any specific number you did not
-verify yourself as a rumour. Your ability text is first-party; that is what wins.
+verify yourself as a rumour. Your own DEEP MIDDLE 30 counts are what win.
 </div>
 </section>
 
@@ -286,7 +290,7 @@ Get bored there on purpose.</p>
   <text x="400" y="97" text-anchor="middle" font-family="ui-monospace, SF Mono, Menlo, monospace"
     font-size="11" font-weight="700" fill="#fbf8f0">FS</text>
   <g font-family="ui-monospace, SF Mono, Menlo, monospace" font-size="10.5" fill="#57544a">
-    <text x="404" y="122" text-anchor="middle" fill="#2f7d4f" font-weight="700" letter-spacing="1">BATES &#183; 94 FS</text>
+    <text x="404" y="122" text-anchor="middle" fill="#2f7d4f" font-weight="700" letter-spacing="1">BROWN &#183; 73 OVR</text>
     <text x="400" y="322" text-anchor="middle" letter-spacing="1.5" fill="#1c1a14" font-weight="700">LINE OF SCRIMMAGE</text>
     <text x="716" y="148" fill="#2f7d4f" font-weight="700">20 yd</text>
     <text x="716" y="188">15 yd</text>
@@ -299,7 +303,7 @@ Get bored there on purpose.</p>
     <text x="400" y="44" text-anchor="middle" fill="#2f7d4f" letter-spacing="1.5" font-weight="700">THE ONLY BOX THAT COUNTS</text>
   </g>
 </svg>
-<figcaption>Shaded box = both KO conditions satisfied at once. Everything the playbook asks of you
+<figcaption>Shaded box = deep middle, inside the hashes, 20+ off. Everything the playbook asks of you
 is in service of arriving there before the snap and staying there until the ball is out.</figcaption>
 </figure>
 </section>
@@ -427,7 +431,7 @@ did not happen.</p>
 <td>Pre-throw movement count. Target under 4 of 40. That number is the habit, not the picks.</td></tr>
 <tr><td>2</td><td><strong>Vary the look.</strong> FOUR JOBS across all four calls, then 20 bait-menu reps.</td>
 <td>Two now: wrong-depth reps, and chase reps. Both to zero.</td></tr>
-<tr><td>3</td><td><strong>Pressure test 1.</strong> Online H2H, three calls only, Bates usered every passing down.</td>
+<tr><td>3</td><td><strong>Pressure test 1.</strong> Online H2H, three calls only, Brown usered every passing down.</td>
 <td>Hit/miss per dropback, plus a written broke-list. That list <em>is</em> session 4.</td></tr>
 <tr><td>4</td><td><strong>Repair.</strong> Only what broke. Seven repair drills, one per failure mode.</td>
 <td>Ten clean in a row on the specific failure. Not &ldquo;it feels better.&rdquo;</td></tr>
@@ -473,12 +477,13 @@ react-only spine already in the playbook.</td></tr>
 <td><span class="conf conf--read">read</span> <strong>Deferred.</strong> Real technique, wrong
 week. Logged as a cue for the next cycle.</td></tr>
 <tr><td>User the safety from 10&#8211;15 yards</td>
-<td><span class="conf conf--reject">rejected</span> Contradicts your Deep In Zone KO threshold.
-Generic advice for a generic safety.</td></tr>
+<td><span class="conf conf--reject">rejected</span> For the deep-middle job, 10&#8211;15 is a robber
+depth, and Cover 1 Robber already uses it. (Until 12/15 the reason was Bates' Deep In Zone KO
+threshold; he was traded, and the job is the reason now.)</td></tr>
 <tr><td>Set safety depth to 9, pinch safety width</td>
 <td><span class="conf conf--reject">rejected</span> Single YouTube guide, Madden version
-unclear, and it switches Bates' ability off. Exactly the kind of number the repo's sourcing rule
-exists to stop.</td></tr>
+unclear, and nine yards leaves the last man an eleven-yard bail against a go ball. Exactly the
+kind of number the repo's sourcing rule exists to stop.</td></tr>
 <tr><td>Put a safety at sub-LB in nickel/dime to lurk the middle</td>
 <td><span class="conf conf--stale">unverified</span> <strong>Held back.</strong> Plausible, but
 it is a different skill from the one this week trains, and 2-4-5 Over Wide already has three
@@ -498,9 +503,11 @@ job and counts three numbers. Every plausible tip you fold in dilutes that. The 
 <strong>Gameday Playsheet</strong> &#183; Skills Lab &#183; <span class="num">usr.safety</span> playbook companion.
 Open the week in-app: <em>Skills &rarr; Lab lens &rarr; Generate week &rarr; Safety usering</em>.
 Related in-app reading: the <em>Coverage Lab</em> for the shells named above, and the
-<em>Personnel Lab</em> for why Bates plays deep and the front has no interior answer.<br>
+<em>Personnel Lab</em> for why the front has no interior answer. The Falcons game plan has why
+Brown is the user after the Bates trade.<br>
 Source: Perplexity digest &ldquo;Madden safety user tips&rdquo;, 17 mixed community sources,
-audited 2026-09-02 against EA's Madden 27 launch ratings and Bates' first-party ability text.
+audited 2026-09-02 against EA's Madden 27 launch ratings and Bates' first-party ability text;
+user safety updated 2026-12-15 against EA's Week 14 roster after the Bates trade.
 No claim on this page is a tested lab result unless the app says so.<br>
 built by nnnsightnnn &#8212; signal from noise
 </footer>

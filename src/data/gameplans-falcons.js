@@ -232,18 +232,20 @@ export const FALCONS_PLAN = {
   },
 
   defense: {
-    // ── BASE: 2-4-5 Over Wide. Three safeties. Bates DEEP as the user. ──
+    // ── BASE: 2-4-5 Over Wide. Brown DEEP as the user, Watts CPU. ──
+    // 12/15: Bates was traded to JAX (11/9). Brown (SPD 90, ACC 95) is the
+    // user; Watts (ZCV 78, AWR 80) stays CPU, Bowman takes the slot.
     base: [
-      { playId: 'falcons-def-2--4--5-over-wide-cover-3-sky', name: 'COVER 3 SKY', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Blind-safe #1. Bates deep middle, abilities ON' },
+      { playId: 'falcons-def-2--4--5-over-wide-cover-3-sky', name: 'COVER 3 SKY', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Blind-safe #1. User Brown deep middle, Watts CPU' },
       { playId: 'falcons-def-2--4--5-over-wide-tampa-2', name: 'TAMPA 2', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Blind-safe #2. Deablo runs the pipe, kept clean' },
-      { playId: 'falcons-def-2--4--5-over-wide-cover-4-quarters', name: 'COVER 4 QUARTERS', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Blind-safe #3. Watts ZCV 81 plays here, not man' },
+      { playId: 'falcons-def-2--4--5-over-wide-cover-4-quarters', name: 'COVER 4 QUARTERS', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Blind-safe #3. Watts ZCV 78 plays here, not man' },
       { playId: 'falcons-def-2--4--5-over-wide-cover-1-robber', name: 'COVER 1 ROBBER', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Blind-safe #4. Man call: Bowman to the slot' },
     ],
 
     vs10: [
       { playId: 'falcons-def-2--4--5-over-wide-cover-6', name: 'COVER 6', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Qtr-qtr-half. Roll the half to their field side' },
       { playId: 'falcons-def-2--4--5-over-wide-cover-3-cloud-show-2', name: 'COVER 3 CLOUD SHOW 2', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Shows 2, plays 3. Cloud kills the sideline' },
-      { playId: 'falcons-def-dime-2--3-1-double-wr1', name: '1 DOUBLE WR1', type: 'pass', formation: 'Dime 2-3', playbook: DEF, note: 'Erase the alpha. Bates free as the user' },
+      { playId: 'falcons-def-dime-2--3-1-double-wr1', name: '1 DOUBLE WR1', type: 'pass', formation: 'Dime 2-3', playbook: DEF, note: 'Erase the alpha. Brown free as the user' },
       { playId: 'falcons-def-2--4--5-over-wide-cover-2-man', name: 'COVER 2 MAN', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Man under 2 deep. Shade to the release (9/16)' },
     ],
 
@@ -264,7 +266,7 @@ export const FALCONS_PLAN = {
     '3short': [
       { playId: 'falcons-def-3--4-cub-olb-blitz', name: 'OLB BLITZ', type: 'pass', formation: '3-4 Cub', playbook: DEF, note: 'Show blitz, force it wide. Ebukam + Za\'Darius' },
       { playId: 'falcons-def-2--4--5-over-wide-thunder-smoke', name: 'THUNDER SMOKE', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Only 2-4-5 short-yardage call. Pinch the line' },
-      { playId: 'falcons-def-2--4--5-over-wide-cover-1-sting', name: 'COVER 1 STING', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Bates in the box HERE and only here' },
+      { playId: 'falcons-def-2--4--5-over-wide-cover-1-sting', name: 'COVER 1 STING', type: 'pass', formation: '2-4-5 Over Wide', playbook: DEF, note: 'Brown in the box HERE and only here' },
     ],
 
     '3long': [
